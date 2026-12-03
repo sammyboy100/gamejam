@@ -17,13 +17,15 @@ class Overlay:
         self.big_color = RED
         self.dim = True
         self.bottom = None
+        self.top = None
 
     def show(self, title='', lines=(), say=(), big='', buttons=(), stars=None, big_color=RED, dim=True,
-             bottom=None):
+             bottom=None, top=None):
         """buttons: lista de (texto, acción). El primero es el principal (Enter).
         bottom: si se da, el cartel queda pequeño abajo (con su borde inferior en esa 'y') y no tapa el tablero."""
         self.active = True
         self.bottom = bottom
+        self.top = top
         self.big, self.title = big, title
         self.lines, self.say = list(lines), list(say)
         self.stars, self.big_color, self.dim = stars, big_color, dim
@@ -62,7 +64,7 @@ class Overlay:
         width = 760
         parts = []
         if self.big:
-            size = (96 if len(self.big) <= 2 else 84) if self.bottom is None else 54
+            size = (96 if len(self.big) <= 2 else 84) if self.bottom is None and self.top is None else 54
             parts.append(fonts.brush(size).render(self.big, True, self.big_color))
         if self.title:
             parts.append(fonts.ui(30, True).render(self.title, True, INK))
@@ -82,6 +84,9 @@ class Overlay:
         if self.bottom is not None:
             box.width = 900
             box.midbottom = (502, self.bottom)
+        elif self.top is not None:
+            box.width = 900
+            box.midtop = (502, self.top)
         pygame.draw.rect(screen, (58, 42, 28), box.inflate(16, 16), border_radius=10)
         pygame.draw.rect(screen, PAPER, box, border_radius=8)
         y = box.top + 24

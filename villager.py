@@ -52,6 +52,9 @@ class VillagerRenderer:
 
     def draw(self, screen, grid, fixed, ox, oy, now, hidden=None):
         rows, cols = grid.shape
+        if not hasattr(self, 'dot'):
+            self.dot = pygame.Surface((6, 6), pygame.SRCALPHA)
+            pygame.draw.circle(self.dot, (*DEAD, 110), (3, 3), 2)
         for r in range(rows):
             y = oy + r * CELL + CELL - SPR_H + 8
             for c in range(cols):
@@ -59,6 +62,9 @@ class VillagerRenderer:
                     continue
                 v = int(grid[r, c])
                 frame = int(round(self.stand[r, c] * (FRAMES - 1)))
+                if not v and frame == 0:      # quien no cree nada es solo un puntito: menos ruido
+                    screen.blit(self.dot, (ox + c * CELL + CELL // 2 - 3, oy + r * CELL + CELL // 2))
+                    continue
                 spr = self.cache.get(v, self.cache[0])[frame] if v else self.cache[0][min(frame, 2)]
                 x = ox + c * CELL + CELL // 2 - SPR_W // 2
                 bob = 0

@@ -4,7 +4,8 @@ import fonts
 from button import Button
 from config import PANEL_X, PANEL_W, BOARD_Y, PAPER, RED
 
-BUTTONS_Y = BOARD_Y + 250
+BUTTONS_Y = BOARD_Y + 328
+CARDS_Y = BOARD_Y + 264
 
 
 class Panel:
@@ -33,9 +34,12 @@ class Panel:
             for b in self.buttons.values():
                 if b.hit(event.pos):
                     return b.action
+            for i, rect in enumerate(getattr(self, 'card_rects', [])):
+                if rect.collidepoint(event.pos):
+                    return f'card{i}'
         return None
 
-    def draw(self, screen, goal, stats, hints, dial=None, dial_label=''):
+    def draw(self, screen, goal, stats, hints, dial=None, dial_label='', cards=(), selected=0):
         x, y, w = PANEL_X, BOARD_Y - 6, PANEL_W
         body = fonts.ui(16)
         for line in fonts.wrap(goal, body, w)[:6]:
@@ -51,6 +55,19 @@ class Panel:
             py = BOARD_Y + 196 + (i // 2) * 22
             screen.blit(t, (px, py))
             screen.blit(v, (px + t.get_width(), py - 1))
+        self.card_rects = []
+        if cards:
+            cw = (w - 6 * (len(cards) - 1)) // len(cards)
+            for i, card in enumerate(cards):
+                rect = pygame.Rect(x + i * (cw + 6), CARDS_Y, cw, 56)
+                self.card_rects.append(rect)
+                on = i == selected
+                pygame.draw.rect(screen, PAPER if on else (45, 40, 35), rect, border_radius=8)
+                pygame.draw.rect(screen, RED if on else (110, 100, 88), rect, 2, border_radius=8)
+                ch = fonts.brush(26).render(card.char, True, RED if on else PAPER)
+                screen.blit(ch, ch.get_rect(midtop=(rect.centerx, rect.top + 3)))
+                name = fonts.ui(12, True).render(f'{i + 1} {card.name}', True, (27, 26, 23) if on else (200, 190, 170))
+                screen.blit(name, name.get_rect(midbottom=(rect.centerx, rect.bottom - 4)))
         for b in self.buttons.values():
             b.draw(screen)
         y = BUTTONS_Y + 54 + 46 * 4 + 6

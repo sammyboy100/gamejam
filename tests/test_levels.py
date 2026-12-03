@@ -5,25 +5,7 @@ import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 from levelManager import LevelManager  # noqa: E402
-from act import Act  # noqa: E402
-from board import TRUTH  # noqa: E402
-
-
-def play(level, cells, truths=()):
-    act = Act(level)
-    for r, c in truths:
-        act.toggle_truth(r, c)
-    for r, c in cells:
-        if level.zone and level.zone.contains(r, c):
-            act.toggle_seed(r, c)
-        else:
-            act.toggle_truth(r, c)
-    act.load_start()
-    for _ in range(level.gens + 5):
-        res = act.step()
-        if res:
-            return res[0]
-    return 'none'
+from helpers import play  # noqa: E402
 
 
 class TestLevels(unittest.TestCase):
@@ -41,6 +23,8 @@ class TestLevels(unittest.TestCase):
 
     def test_doing_nothing_loses_acts_4_and_5(self):
         self.assertEqual(play(self.lm.levels[3], []), 'fail')
+        # en el acto 4 un solo desmentido que no se reemplaza tampoco alcanza
+        self.assertEqual(play(self.lm.levels[3], [(14, 27)], replace_truths=False), 'fail')
         lv = self.lm.levels[4]
         cells = [c for c in lv.solution() if lv.zone.contains(*c)]  # planeadores sin desmentido
         self.assertEqual(play(lv, cells), 'fail')

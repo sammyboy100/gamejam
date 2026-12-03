@@ -30,7 +30,7 @@ class ScreenTutorial(ScreenBase):
         self.renderer = VillagerRenderer(STORY_COLORS, COLS, ROWS)
         self.overlay = Overlay()
         self.status = Status()
-        self.clouds = CloudLayer((BOARD_X, BOARD_Y, BOARD_W, BOARD_H), seed=4)
+        self.clouds = CloudLayer((BOARD_X, BOARD_Y, BOARD_W, BOARD_H), count=2, seed=4)
         self.dial = TimeDial()
         self.whispers = WhisperManager(BOARD_X, BOARD_Y, (BOARD_X, BOARD_Y, BOARD_W, BOARD_H))
         self.run_button = Button((PANEL_X, BOARD_Y + 330, PANEL_W, 50), 'Soltar el rumor', 'run', 'Espacio', True)

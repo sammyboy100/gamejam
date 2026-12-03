@@ -35,5 +35,5 @@ class TigerShadow:
         for img, mult in ((self.halo, 0.35), (self.base, 1.0)):
             w, h = int(img.get_width() * breath), int(img.get_height() * breath)
             scaled = pygame.transform.smoothscale(img, (w, h))
-            scaled.set_alpha(int((18 + 120 * self.strength) * mult))
+            scaled.set_alpha(int((12 + 85 * self.strength) * mult))
             screen.blit(scaled, scaled.get_rect(center=self.center))

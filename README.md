@@ -65,19 +65,32 @@ Las pruebas automáticas comprueban que los 5 actos se pueden ganar en las 4 dif
 ### Modo Historia (1 jugador, 5 actos, máximo 5 minutos)
 Eres aprendiz del ministro Pang Cong en el reino de Wei.
 
+**Cómo se juega:** eliges una **carta** (teclas 1-4) y haces clic en la zona roja:
+Persona (人), Bloque (口), Planeador (行) o Desmentido (真). Al pasar el mouse con un planeador aparece su
+**guía**, que simula el recorrido real y dice *¡Llega al palacio!*, *Se deshace aquí* o *Se pierde*.
+Clic derecho quita una figura; `Z` deshace. En Leyenda no hay cartas: dibujas persona por persona.
+
+**Decisiones en vivo:** en los actos 3, 4 y 5 tienes **energía** (●●○) que se recarga con las generaciones.
+Con la simulación corriendo puedes lanzar más figuras o poner desmentidos. En el acto 4 cada desmentido
+dura 60 generaciones (su anillo se va vaciando): es una defensa en tiempo real contra la chismosa.
+
+**Si pierdes, aprendes:** el juego marca en el pueblo *dónde* se rompió tu rumor y *por qué*
+("Chocó con las casas vacías", "Por aquí entró el chisme") y puedes **retroceder 20 generaciones** para verlo.
+Cuando no pasa nada nuevo, la simulación acelera sola (hasta ×2.5).
+
 | Acto | Objetivo | Condición de victoria | Derrota |
 |---|---|---|---|
 | 1 · Una voz | Sembrar un rumor que no muera | Sigue vivo 12 generaciones | El rumor se extingue |
 | 2 · El viaje | Llevar el rumor al palacio (王宫) | Un creyente entra al palacio | Se apaga o se acaba el tiempo |
 | 3 · Tres voces | El rey solo cree con 3 voces separadas | 3 llegadas separadas | No llegan 3 a tiempo |
-| 4 · La fábrica de chismes | Frenar el cañón de chismes de la chismosa | Aguantar 180 generaciones | El chisme llega a tu casa (家) |
+| 4 · La fábrica de chismes | Defensa en vivo: reponer desmentidos que se gastan | Aguantar 180 generaciones | El chisme llega a tu casa (家) |
 | 5 · El regreso | Llevar la verdad 3 veces antes que un chisme | 3 llegadas tuyas | Un solo chisme toca el palacio |
 
 Al terminar: epílogo con lo que pasó en la historia real y una tabla de resultados (tiempo, intentos,
 pistas y estrellas). El reloj de 5:00 se detiene mientras lees.
 
-**Controles:** clic para susurrar o poner un desmentido (真) · `Espacio` soltar/pausar · `B` retroceder una
-generación · `E` editar · `C` borrar · `F` rápido · `H` pista (−10 s) · `M` sonido · `Esc` menú.
+**Controles:** `1-4` elegir carta · clic colocar · clic derecho quitar · `Z` deshacer · `Espacio` soltar/pausar ·
+`B` retroceder una generación · `E` editar · `C` borrar todo · `F` rápido · `H` pista · `M` sonido · `Esc` menú.
 
 ### Modo Versus · El Mercado (2 a 4 jugadores, humanos o CPU)
 Cada jugador es un rumor de color y lanza figuras desde su esquina. **El primero que llega 3 veces al rey (王) gana.**
@@ -108,7 +121,8 @@ screenBase.py         -> ciclo loop() común (eventos, update, draw)
   screenVersus.py     -> modo versus
   screenResult.py     -> tabla de resultados
 board.py              -> motor de Conway con numpy y varios colores (B3/S23 + mayoría/duda)
-act.py                -> reglas de cada acto (sin dibujo, se prueba solo)
+act.py                -> reglas de cada acto (sin dibujo, se prueba solo): cartas, energía, guía, por qué se perdió
+card.py               -> las cartas de figuras (Persona, Bloque, Planeador, Desmentido)
 difficulty.py         -> Fácil / Medio / Difícil / Leyenda
 lifeLoader.py         -> fondo animado del Juego de la Vida (versión PyGame del componente GameOfLifeLoader)
 level.py / levelManager.py -> actos cargados desde data/levels.json
@@ -135,7 +149,7 @@ soundManager.py       -> efectos sintetizados con numpy + música en music/
 data/levels.json      -> los 5 actos (objetivos, zonas, pistas)
 data/story.json       -> textos de la fábula y el epílogo
 data/tutorial.json    -> los 6 pasos del tutorial
-tests/                -> pruebas: reglas, actos, dificultades y tutorial
+tests/                -> pruebas: reglas, actos, dificultades y tutorial (helpers.py juega como una persona)
 ```
 
 ### Pruebas

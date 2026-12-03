@@ -24,6 +24,9 @@ class Level:
         self.gun = tuple(data['gun']) if data.get('gun') else None
         self.spawner = data.get('spawner')
         self.hints = [self._expand_hint(h) for h in data.get('hints', [])]
+        self.cards = data.get('cards', ['person'])         # figuras que se pueden colocar
+        self.glider_dir = data.get('glider_dir', 'dr')     # hacia dónde caminan los planeadores
+        self.live = data.get('live')                       # energía para jugar durante la simulación
 
     @staticmethod
     def _expand_hint(h):

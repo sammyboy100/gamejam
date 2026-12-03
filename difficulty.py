@@ -3,7 +3,7 @@
 
 class Difficulty:
     def __init__(self, key, name, char, description, clock, hint_penalty, hints, preview,
-                 extra_truths, extra_seeds, gens_mult, speed_mult, spawner_every):
+                 extra_truths, extra_seeds, gens_mult, speed_mult, spawner_every, free_draw=False):
         self.key = key
         self.name = name
         self.char = char                    # carácter chino que la representa
@@ -17,6 +17,7 @@ class Difficulty:
         self.gens_mult = gens_mult          # más (o menos) generaciones de margen
         self.speed_mult = speed_mult        # velocidad de la simulación
         self.spawner_every = spawner_every  # cada cuántas generaciones dispara la chismosa (acto 5)
+        self.free_draw = free_draw          # Leyenda: sin cartas de figuras, se dibuja persona por persona
 
 
 DIFFICULTIES = [
@@ -32,10 +33,10 @@ DIFFICULTIES = [
                'Cada pista cuesta 10 segundos.', 'Las generaciones justas.'],
                clock=300, hint_penalty=10, hints=True, preview=False, extra_truths=0, extra_seeds=0,
                gens_mult=1.0, speed_mult=1.0, spawner_every=16),
-    Difficulty('leyenda', 'Leyenda', '神', ['Sin vista previa y sin pistas.',
-               'Solo 3:30 para los 5 actos y simulación más rápida.', 'La chismosa dispara más seguido.'],
+    Difficulty('leyenda', 'Leyenda', '神', ['Sin vista previa, sin pistas y sin cartas de figuras:',
+               'dibujas a cada persona tú mismo.', 'Solo 3:30 para los 5 actos y simulación más rápida.'],
                clock=210, hint_penalty=0, hints=False, preview=False, extra_truths=0, extra_seeds=0,
-               gens_mult=1.0, speed_mult=1.2, spawner_every=14),
+               gens_mult=1.0, speed_mult=1.2, spawner_every=14, free_draw=True),
 ]
 
 

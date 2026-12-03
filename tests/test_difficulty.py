@@ -6,22 +6,12 @@ import unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 from levelManager import LevelManager  # noqa: E402
 from act import Act  # noqa: E402
+from helpers import play as _play  # noqa: E402
 from difficulty import DIFFICULTIES  # noqa: E402
 
 
 def play(level, diff, cells):
-    act = Act(level, diff)
-    for r, c in cells:
-        if level.zone and level.zone.contains(r, c):
-            act.toggle_seed(r, c)
-        else:
-            act.toggle_truth(r, c)
-    act.load_start()
-    for _ in range(act.gens + 5):
-        res = act.step()
-        if res:
-            return res[0]
-    return 'none'
+    return _play(level, cells, diff)
 
 
 class TestDifficulty(unittest.TestCase):
