@@ -1,0 +1,199 @@
+[
+  {
+    "title": "三人成虎: tres voces hacen un creyente",
+    "text": "Una persona empieza a creer un rumor cuando exactamente 3 de sus 8 vecinos ya lo creen. Es la regla de la fábula y la regla de Conway.",
+    "do": "Toca las 3 casillas punteadas y suelta el rumor. Mira a la persona marcada con el anillo dorado.",
+    "ghost": [
+      [
+        9,
+        18
+      ],
+      [
+        9,
+        20
+      ],
+      [
+        11,
+        19
+      ]
+    ],
+    "target": [
+      10,
+      19
+    ],
+    "gens": 1,
+    "speed": 0.7,
+    "check": {
+      "alive": [
+        10,
+        19
+      ]
+    },
+    "ok": "¡Nació un creyente! Con 3 vecinos que lo dicen, cualquiera lo cree. Fíjate que los 3 que lo dijeron se sentaron: cada uno estaba solo.",
+    "caption": "¡Ahora cree!"
+  },
+  {
+    "title": "Una voz sola se olvida",
+    "text": "Si menos de 2 vecinos te repiten el rumor, lo olvidas.",
+    "do": "Toca la casilla punteada y suelta el rumor.",
+    "ghost": [
+      [
+        10,
+        19
+      ]
+    ],
+    "gens": 1,
+    "speed": 0.7,
+    "check": {
+      "empty": true
+    },
+    "ok": "Se olvidó. Nadie se lo repitió. Por eso en el Acto 1 necesitas un grupo que se sostenga solo.",
+    "caption": "Lo olvidó: nadie se lo repitió"
+  },
+  {
+    "title": "Demasiadas voces suenan falso",
+    "text": "Si más de 3 vecinos te repiten lo mismo, empiezas a sospechar y dejas de creerlo.",
+    "do": "Toca las 5 casillas punteadas (una cruz) y suelta el rumor. Mira a la persona del centro.",
+    "ghost": [
+      [
+        9,
+        19
+      ],
+      [
+        10,
+        18
+      ],
+      [
+        10,
+        19
+      ],
+      [
+        10,
+        20
+      ],
+      [
+        11,
+        19
+      ]
+    ],
+    "target": [
+      10,
+      19
+    ],
+    "gens": 1,
+    "speed": 0.7,
+    "check": {
+      "dead": [
+        10,
+        19
+      ]
+    },
+    "ok": "La del centro tenía 4 vecinos creyentes: demasiado, así que lo olvidó. Seguir creyendo necesita 2 o 3.",
+    "caption": "Tenía 4 vecinos: lo olvidó"
+  },
+  {
+    "title": "Un rumor que nunca muere",
+    "text": "Cuatro personas en cuadrado tienen cada una justo 3 vecinos creyentes: nadie olvida y nadie nuevo nace.",
+    "do": "Toca el cuadrado punteado y suelta el rumor.",
+    "ghost": [
+      [
+        10,
+        19
+      ],
+      [
+        10,
+        20
+      ],
+      [
+        11,
+        19
+      ],
+      [
+        11,
+        20
+      ]
+    ],
+    "gens": 8,
+    "speed": 1.6,
+    "check": {
+      "count": 4
+    },
+    "ok": "Ocho generaciones y sigue igual. Esta es la solución del Acto 1.",
+    "caption": "Sigue igual: nunca muere"
+  },
+  {
+    "title": "El planeador: un rumor que viaja",
+    "text": "Esta forma de 5 personas se rehace sola una casilla más allá cada 4 generaciones. Así un rumor cruza el pueblo.",
+    "do": "Toca las 5 casillas punteadas y suelta el rumor.",
+    "ghost": [
+      [
+        6,
+        15
+      ],
+      [
+        7,
+        16
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        8,
+        16
+      ]
+    ],
+    "gens": 24,
+    "speed": 3.5,
+    "check": {
+      "moved": 11
+    },
+    "ok": "¡Caminó en diagonal! Con planeadores llevas el rumor hasta el palacio en los Actos 2, 3 y 5.",
+    "caption": "¡Caminó en diagonal!"
+  },
+  {
+    "title": "El desmentido (真) frena un chisme",
+    "text": "Un desmentido es una persona que nunca cree nada. Si un planeador choca con ella, se deshace.",
+    "do": "Ya hay un chisme en camino. Toca la casilla punteada para poner el desmentido y suéltalo.",
+    "preset": [
+      [
+        6,
+        15
+      ],
+      [
+        7,
+        16
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        8,
+        16
+      ]
+    ],
+    "preset_color": 2,
+    "truth": [
+      [
+        11,
+        19
+      ]
+    ],
+    "gens": 40,
+    "speed": 5,
+    "check": {
+      "empty": true
+    },
+    "ok": "El chisme se deshizo contra la verdad. Así frenas a la chismosa en los Actos 4 y 5.",
+    "caption": "El chisme se deshizo"
+  }
+]

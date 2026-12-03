@@ -1,0 +1,11 @@
+{
+  "intro": [
+    {"big": "一人", "lines": ["Reino de Wei, hace más de 2000 años. Antes de partir de viaje, el ministro Pang Cong le pregunta al rey:"], "say": ["—Si una persona le dijera que hay un tigre en el mercado, ¿le creería?", "—No —responde el rey."]},
+    {"big": "二人", "lines": [], "say": ["—¿Y si se lo dijeran dos personas?", "—Empezaría a dudar."]},
+    {"big": "三人成虎", "lines": ["En el mercado no hay tigres. Pero si tres personas lo dicen, el tigre existe.", "Tú eres aprendiz de Pang Cong y vas a demostrarlo con las reglas del pueblo:", "Nace un creyente si exactamente 3 vecinos creen el rumor. Sigue creyendo con 2 o 3. Olvida con menos de 2 o más de 3.", "Tienes como máximo 5 minutos para los 5 actos (depende de la dificultad). El reloj se detiene mientras lees."], "say": ["—¿Y si fueran tres?", "—Entonces lo creería."]}
+  ],
+  "epilogue": [
+    {"big": "王", "title": "El rey recibe a Pang Cong", "lines": ["La verdad llegó tres veces al palacio antes que el chisme."], "say": ["Tú cambiaste la historia."]},
+    {"big": "史", "title": "Lo que pasó de verdad", "lines": ["Según el antiguo libro Zhan Guo Ce, las calumnias llegaron a la corte antes que Pang Cong. Cuando por fin volvió, el rey ya no quiso recibirlo."], "say": ["Tres personas hicieron un tigre. Y el rey lo creyó."]}
+  ]
+}

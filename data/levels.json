@@ -1,0 +1,295 @@
+[
+  {
+    "name": "Acto 1 · Una voz",
+    "story": "Pang Cong te pide una prueba: siembra un rumor que el pueblo no pueda olvidar.",
+    "goal": "Con {seeds} susurros, haz que el rumor siga vivo durante {gens} generaciones.",
+    "tip": "Cuatro personas juntas en cuadrado se repiten el rumor para siempre. ¿Y tres en fila?",
+    "type": "survive",
+    "seeds": 4,
+    "blocks": 0,
+    "zone": [
+      8,
+      16,
+      8,
+      8
+    ],
+    "walls": [],
+    "gens": 12,
+    "speed": 4,
+    "hints": [
+      {
+        "text": "Prueba un cuadrado de 2×2. Cada persona tiene justo 3 vecinos creyentes, así que nadie olvida y nadie nuevo nace."
+      },
+      {
+        "text": "Aquí está: marca las 4 casillas punteadas y suelta el rumor.",
+        "ghost": [
+          [
+            10,
+            18
+          ],
+          [
+            10,
+            19
+          ],
+          [
+            11,
+            18
+          ],
+          [
+            11,
+            19
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Acto 2 · El viaje",
+    "story": "Ahora el rumor tiene que cruzar el pueblo y llegar a oídos del rey.",
+    "goal": "Con {seeds} susurros, lleva tu rumor hasta el palacio (王宫) antes de la generación {gens}.",
+    "tip": "Hay una forma de 5 personas que camina en diagonal. Cuidado con las casas vacías.",
+    "type": "reach",
+    "seeds": 5,
+    "blocks": 0,
+    "zone": [
+      1,
+      1,
+      7,
+      7
+    ],
+    "walls": [
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        10,
+        10
+      ]
+    ],
+    "goal_zone": [
+      15,
+      12,
+      9,
+      19
+    ],
+    "gens": 120,
+    "speed": 12,
+    "hints": [
+      {
+        "text": "Usa el planeador: una persona arriba al centro, una al medio a la derecha y tres abajo (.X. / ..X / XXX). Avanza una casilla en diagonal cada 4 generaciones, hacia abajo a la derecha."
+      },
+      {
+        "text": "Si lo pones en el centro de la zona, choca con las casas vacías. Prueba en una esquina: abajo a la izquierda o arriba a la derecha."
+      },
+      {
+        "text": "Esta posición funciona: marca las 5 casillas punteadas.",
+        "gliders": [
+          [
+            5,
+            1,
+            "dr"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Acto 3 · Tres voces",
+    "story": "El rey no le cree a una sola voz. Pang Cong te lo advirtió: hacen falta tres.",
+    "goal": "Con {seeds} susurros, haz que tu rumor llegue al palacio tres veces por separado (一 二 三) antes de la generación {gens}. Si dos llegan juntos, el rey los oye como una sola voz.",
+    "tip": "Tres planeadores a distintas distancias del palacio llegan uno detrás de otro.",
+    "type": "reach3",
+    "need": 3,
+    "seeds": 15,
+    "blocks": 0,
+    "zone": [
+      1,
+      1,
+      9,
+      9
+    ],
+    "walls": [
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        10,
+        10
+      ]
+    ],
+    "goal_zone": [
+      15,
+      12,
+      9,
+      19
+    ],
+    "gens": 170,
+    "speed": 14,
+    "hints": [
+      {
+        "text": "Arma tres planeadores, pero no a la misma distancia: el que está más lejos llega después. Deja al menos una casilla libre entre ellos para que no choquen."
+      },
+      {
+        "text": "Las casas vacías siguen en el medio. Usa las orillas de la zona: arriba y a la izquierda."
+      },
+      {
+        "text": "Esta combinación funciona: marca las 15 casillas punteadas.",
+        "gliders": [
+          [
+            1,
+            2,
+            "dr"
+          ],
+          [
+            2,
+            7,
+            "dr"
+          ],
+          [
+            5,
+            2,
+            "dr"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Acto 4 · La fábrica de chismes",
+    "story": "Pang Cong parte hacia el reino de Zhao. Apenas se va, sus enemigos contratan a una chismosa: dirá que tú, su aprendiz, eres un ladrón.",
+    "goal": "La chismosa no para de lanzar «ladrón» hacia tu casa (家). Toca el pueblo para poner hasta {blocks} desmentidos (真) y aguanta {gens} generaciones.",
+    "tip": "Mira por dónde viajan sus chismes. Una sola verdad bien puesta frena a muchos.",
+    "type": "defend",
+    "seeds": 0,
+    "blocks": 2,
+    "zone": null,
+    "walls": [],
+    "gun": [
+      1,
+      1
+    ],
+    "home_zone": [
+      18,
+      30,
+      6,
+      10
+    ],
+    "gens": 180,
+    "speed": 10,
+    "danger": "¡El chisme se acerca a tu casa!",
+    "hints": [
+      {
+        "text": "Primero solo observa: suelta a la chismosa y fíjate por dónde salen sus chismes. Puedes poner los desmentidos con el juego corriendo."
+      },
+      {
+        "text": "Los chismes salen por abajo del cañón y viajan en diagonal por la franja marcada. Pon un 真 dentro de esa franja.",
+        "band": [
+          11,
+          17,
+          12,
+          15
+        ]
+      },
+      {
+        "text": "Pon un desmentido justo en la casilla punteada.",
+        "ghost": [
+          [
+            14,
+            27
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Acto 5 · El regreso",
+    "story": "Pang Cong vuelve a Wei, pero los chismes corren hacia el palacio más rápido que él. En la historia real ganaron los chismes. Esta vez puedes cambiarla.",
+    "goal": "Lleva la verdad tres veces al palacio (一 二 三) antes de que llegue un solo chisme. Tienes {seeds} susurros y {blocks} desmentido(s) (真), que puedes poner fuera de tu zona.",
+    "tip": "Tus planeadores bajan hacia la izquierda: .X. / X.. / XXX. El chisme de la chismosa cruza su camino.",
+    "type": "final",
+    "need": 3,
+    "seeds": 15,
+    "blocks": 1,
+    "zone": [
+      1,
+      26,
+      8,
+      12
+    ],
+    "walls": [],
+    "goal_zone": [
+      17,
+      15,
+      7,
+      10
+    ],
+    "spawner": {
+      "origin": [
+        3,
+        8
+      ],
+      "every": 16
+    },
+    "gens": 200,
+    "speed": 12,
+    "danger": "¡Un chisme va hacia el palacio!",
+    "hints": [
+      {
+        "text": "Si un solo chisme toca el palacio, pierdes. Antes de soltar, pon tu desmentido (真) en el camino de la chismosa: tócalo fuera de tu zona."
+      },
+      {
+        "text": "El chisme baja en diagonal por la franja marcada. Un 真 ahí lo detiene. Después manda tus tres planeadores a distintas distancias.",
+        "band": [
+          6,
+          15,
+          4,
+          6
+        ]
+      },
+      {
+        "text": "Esta combinación funciona: los 3 planeadores y el desmentido punteados.",
+        "gliders": [
+          [
+            1,
+            26,
+            "dl"
+          ],
+          [
+            1,
+            30,
+            "dl"
+          ],
+          [
+            6,
+            27,
+            "dl"
+          ]
+        ],
+        "ghost": [
+          [
+            6,
+            11
+          ]
+        ]
+      }
+    ]
+  }
+]
