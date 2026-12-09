@@ -81,7 +81,7 @@ class Soldier(Enemy):
         self.set_state('alert', 0.45 + delay)
         self.show_mark('!')
         if shout:
-            world.texts.add(random.choice(self.shouts_alert), self.x, self.y - self.h - 8, CARMINE_LIGHT, 1.4, 8)
+            world.texts.add(random.choice(self.shouts_alert), self.x, self.y - self.h - 8, CARMINE_LIGHT, 1.4, 8, shout=True)
             world.alert_nearby(self, 190)        # avisa a los compañeros
 
     def show_mark(self, mark, time=1.0):
@@ -221,7 +221,7 @@ class Soldier(Enemy):
         self.retreated = True
         world.director.release(self)
         self.set_state('retreat', 1.6)
-        world.texts.add(random.choice(self.shouts_help), self.x, self.y - self.h - 8, GOLD, 1.4, 8)
+        world.texts.add(random.choice(self.shouts_help), self.x, self.y - self.h - 8, GOLD, 1.4, 8, shout=True)
         world.alert_nearby(self, 320, force=True)
 
     def wants_to_talk(self):
@@ -235,7 +235,6 @@ class Soldier(Enemy):
         self.attack_landed = True
         self.vx = -self.face * 70
         self.set_state('stagger', duration)
-        world.texts.add('¡aturdido!', self.x, self.y - self.h - 8, GOLD, 1.0, 9)
 
     def executable(self, world):
         """¿Se le puede aplicar una penitencia? Aturdido, o malherido y sin poder pelear."""

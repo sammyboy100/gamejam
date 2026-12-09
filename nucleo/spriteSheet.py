@@ -13,14 +13,40 @@ FALLBACK = {'preparar': ('quieto',), 'atacar': ('caminar1',), 'herido': ('quieto
 
 
 class SpriteSheet:
+    # Todas las hojas con el mismo nombre comparten dibujos: cada soldado nuevo ya no vuelve a leer sus PNG
+    # del disco (en la versión web eso trababa el juego cada vez que aparecía un enemigo).
+    _shared = {}
+
     def __init__(self, name):
         self.name = name
-        self.meta = {}
-        path = sprite_path(name + '.json')
-        if os.path.exists(path):
-            with open(path, encoding='utf-8') as f:
-                self.meta = json.load(f)
-        self.cache = {}
+        if name not in SpriteSheet._shared:
+            meta = {}
+            path = sprite_path(name + '.json')
+            if os.path.exists(path):
+                with open(path, encoding='utf-8') as f:
+                    meta = json.load(f)
+            SpriteSheet._shared[name] = (meta, {})
+        self.meta, self.cache = SpriteSheet._shared[name]
+
+    def warm(self):
+        """Carga de una vez todas las poses (y su versión volteada), para que no se carguen en plena pelea."""
+        for pose in self.meta:
+            try:
+                self._image(pose, False)
+                self._image(pose, True)
+            except (pygame.error, OSError, KeyError):
+                pass
+
+    @staticmethod
+    def warm_all():
+        for folder in os.listdir(SPRITE_DIR):
+            path = os.path.join(SPRITE_DIR, folder)
+            if os.path.isdir(path):
+                for f in os.listdir(path):
+                    if f.endswith('.json'):
+                        sheet = SpriteSheet(f[:-5])
+                        if sheet.meta and all(isinstance(v, dict) and 'file' in v for v in sheet.meta.values()):
+                            sheet.warm()
 
     def available(self):
         return bool(self.meta)

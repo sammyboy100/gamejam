@@ -212,7 +212,7 @@ class World:
                 e.update(dt, p, self)
                 line = e.wants_to_talk()
                 if line and abs(e.x - p.x) < 260:
-                    self.texts.add(line, e.x, e.y - e.h - 4, (170, 150, 140), 1.8, 8)
+                    self.texts.add(line, e.x, e.y - e.h - 4, (170, 150, 140), 1.8, 8, shout=True)
         self.bullets.update(dt, self.particles)
         solid = [e for e in self.enemies if e.alive and not self.is_shade(e)]
         self.collisions.player_attacks(p, solid, self._hit_enemy)
@@ -515,7 +515,6 @@ class World:
             r = e.rect()
             self.particles.burst(r.centerx + e.face * 8, r.centery, GOLD, 6, 90)
             self.sounds.play('parry')
-            self.texts.add('¡clang!', e.x, e.y - e.h - 4, BONE, 0.6, 8)
             p.vx = -p.face * 120
             self.hitstop = 0.04
             return
@@ -629,7 +628,6 @@ class World:
         self.sounds.play('parry')
         self.particles.burst(b.x, b.y, GOLD, 10, 110)
         self.effects.play('parry', b.x, b.y + 40, speed=1.3)
-        self.texts.add('¡falso!', b.x, b.y - 6, GOLD, 0.8, 8)
 
     def _draw_shade(self, surface, e):
         sx, sy = self.camera.to_screen(e.x, e.y)
@@ -929,9 +927,17 @@ class World:
         elif move == 'embestida':
             self.sounds.play('dash')
             self.effects.play('tajo2', p.x, p.y, flip=flip, speed=1.6, duration=0.18, follow=p)
-            self.texts.add('¡embestida!', p.x, p.y - 62, GOLD, 0.6, 9)
+            self._name_move('¡embestida!')
         elif move == 'condor':
-            self.texts.add('¡golpe de cóndor!', p.x, p.y - 62, GOLD, 0.6, 9)
+            self._name_move('¡golpe de cóndor!')
+
+    def _name_move(self, name):
+        """El nombre de una técnica sale solo la primera vez que la haces en el nivel."""
+        told = self.__dict__.setdefault('_told', set())
+        if name not in told:
+            told.add(name)
+            p = self.player
+            self.texts.add(name, p.x, p.y - 62, GOLD, 0.8, 9)
 
     def _condor_land(self):
         """Golpe de cóndor: al tocar el suelo, una onda que golpea a todos los que están cerca."""
@@ -956,15 +962,14 @@ class World:
         p.face = face
 
     def _count_hit(self, e):
-        """Contador de golpes seguidos: desde el tercero aparece en dorado sobre Inkarry."""
+        """Contador de golpes seguidos: al 5.º y al 8.º aparece en dorado sobre Inkarry."""
         p = self.player
         self.chain += 1
         self.chain_t = 1.6
-        if self.chain >= 3:
-            word = {3: 'golpes', 5: 'golpes ¡bien!', 8: 'golpes ¡furia de Inti!'}.get(self.chain, 'golpes')
+        if self.chain in (5, 8):                    # solo los hitos: contar cada golpe llenaba la pantalla
+            word = {5: 'golpes ¡bien!', 8: 'golpes ¡furia de Inti!'}[self.chain]
             self.texts.add(f'{self.chain} {word}', p.x, p.y - 74, GOLD if self.chain < 8 else CARMINE_LIGHT, 0.9, 10)
-            if self.chain in (5, 8):
-                p.gain_kallpa(8)
+            p.gain_kallpa(8)
 
     def _draw_exit(self, surface):
         sx, sy = self.camera.to_screen(self.width - 20, GROUND)

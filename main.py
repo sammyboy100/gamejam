@@ -12,7 +12,9 @@ from config import LOW_W, LOW_H, IMG_DIR
 from screenManager import ScreenManager
 from screenBase import window_size
 
-pygame.mixer.pre_init(44100, -16, 2, 1024)
+import sys
+# en el navegador un búfer de audio más grande evita cortes cuando un cuadro tarda un poco más
+pygame.mixer.pre_init(44100, -16, 2, 2048 if sys.platform == 'emscripten' else 1024)
 pygame.init()
 # El juego se dibuja a 480x270 y se agranda al mayor tamaño entero que entre en el monitor
 # (x3 en Full HD = 1440x810), sin suavizar. El texto se dibuja nítido encima. F11 = pantalla completa.

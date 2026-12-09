@@ -4,7 +4,6 @@ __pycache__/
 venv/
 .vscode/
 .DS_Store
-_to_delete/
 build/
 kimsa_web/
 .wrangler/

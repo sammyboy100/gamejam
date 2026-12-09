@@ -12,7 +12,7 @@ if errorlevel 1 (
   exit /b
 )
 echo Generando el paquete web (puede tardar un minuto)...
-robocopy "%~dp0." "%~dp0kimsa_web" /MIR /XD kimsa_web build _to_delete .git .wrangler flow_referencias __pycache__ tests /XF *.bat *.zip save.json >nul
+robocopy "%~dp0." "%~dp0kimsa_web" /MIR /XD kimsa_web build .git .wrangler __pycache__ tests /XF *.bat *.zip save.json >nul
 if exist kimsa_web\build rmdir /s /q kimsa_web\build
 set "PY=python"
 if exist "%LOCALAPPDATA%\Programs\Python\Python310\python.exe" set "PY=%LOCALAPPDATA%\Programs\Python\Python310\python.exe"

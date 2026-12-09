@@ -78,9 +78,6 @@ class ScreenTitle(ScreenBase):
             self.go(None if key == 'quit' else key)
         elif event.key == pygame.K_ESCAPE:
             self.go(None)
-        elif pygame.K_1 <= event.key <= pygame.K_9:     # atajo de pruebas: [1]…[5] van directo a un nivel
-            self.sounds.play('pututu')
-            self.go(f'jump_{event.key - pygame.K_1}')
 
     def _open_picker(self):
         import difficulty
@@ -168,5 +165,3 @@ class ScreenTitle(ScreenBase):
             pygame.draw.rect(surface, OCHRE, box, 1)
             fonts.text(surface, msg, BONE, 12, box.center, 'center', outline=False)
         fonts.text(surface, '[W] [S] elegir   [ENTER] aceptar', (150, 132, 116), 10, (10, LOW_H - 4), 'bottomleft')
-        fonts.text(surface, 'pruebas: [1] Qhapaq Ñan  [2] Templo  [3] Cajamarca  [4] Atardecer  [5] Fraile',
-                   (110, 96, 86), 8, (LOW_W - 6, LOW_H - 4), 'bottomright')

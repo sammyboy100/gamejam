@@ -7,6 +7,7 @@ import pygame
 from config import IMG_DIR
 
 EFFECT_DIR = os.path.join(IMG_DIR, 'efectos')
+UNUSED = {'sol_inti', 'rayos_luz'}      # ya no se usan en ningún nivel: no se precargan
 
 
 class EffectSheet:
@@ -17,6 +18,13 @@ class EffectSheet:
         if name not in cls._cache:
             cls._cache[name] = cls(name)
         return cls._cache[name]
+
+    @classmethod
+    def warm_all(cls):
+        """Carga todos los efectos al empezar: si se cargan en el primer golpe, la versión web se traba."""
+        for f in os.listdir(EFFECT_DIR):
+            if f.endswith('.json') and f[:-5] not in UNUSED:
+                cls.get(f[:-5])
 
     def __init__(self, name):
         self.name = name
@@ -34,16 +42,31 @@ class EffectSheet:
         except (pygame.error, OSError, ValueError):
             return
         w, h = meta['size']
+        self.size = (w, h)
         cols = meta['columns']
+        # Cada cuadro se guarda recortado a lo que tiene dibujado (la mayor parte de la hoja es transparente)
+        # y la versión volteada se hace solo si alguien la pide: así los efectos ocupan mucha menos memoria,
+        # que en la versión web era lo que más trababa el juego.
+        self.offs = []
         for i in range(meta['frames']):
-            frame = sheet.subsurface((i % cols * w, i // cols * h, w, h)).copy()
-            self.frames.append(frame)
-            self.frames_flip.append(pygame.transform.flip(frame, True, False))
+            frame = sheet.subsurface((i % cols * w, i // cols * h, w, h))
+            box = frame.get_bounding_rect(1)
+            if box.w == 0 or box.h == 0:
+                box = pygame.Rect(0, 0, 1, 1)
+            self.frames.append(frame.subsurface(box).copy())
+            self.offs.append((box.x, box.y))
+            self.frames_flip.append(None)
         self.fps, self.loop, self.pivot = meta['fps'], meta['loop'], tuple(meta['pivot'])
         self.add = meta.get('blend') == 'add'      # luz sobre fondo negro (videos de Flow): se suma a la escena
 
     def available(self):
         return bool(self.frames)
+
+    def full(self, i):
+        """El cuadro i entero, del tamaño original de la hoja (para capas que cubren toda la pantalla)."""
+        img = pygame.Surface(self.size, pygame.SRCALPHA)
+        img.blit(self.frames[i], self.offs[i])
+        return img
 
     def duration(self):
         return len(self.frames) / self.fps
@@ -70,8 +93,17 @@ class EffectSheet:
         i = self.frame_index(t)
         if i is None:
             return
-        img = (self.frames_flip if flip else self.frames)[i]
-        px = img.get_width() - self.pivot[0] if flip else self.pivot[0]
+        if flip:
+            img = self.frames_flip[i]
+            if img is None:
+                img = self.frames_flip[i] = pygame.transform.flip(self.frames[i], True, False)
+            dx = self.size[0] - self.offs[i][0] - img.get_width()
+            px = self.size[0] - self.pivot[0]
+        else:
+            img = self.frames[i]
+            dx = self.offs[i][0]
+            px = self.pivot[0]
+        sx, sy = sx + dx, sy + self.offs[i][1]
         if self.add:
             if alpha < 255:
                 img = img.copy()

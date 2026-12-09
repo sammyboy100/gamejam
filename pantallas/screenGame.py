@@ -232,7 +232,7 @@ class ScreenGame(ScreenBase):
             into_cave = self.world.door.kind == 'cueva'          # se entra a la oscuridad: fundido a negro
             i = burn.frame_index(self.leaving * 1.1) if burn.available() and not into_cave else None
             if i is not None:                     # la pantalla se quema desde los bordes (pixelfx)
-                surface.blit(pygame.transform.scale(burn.frames[i], (LOW_W, LOW_H)), (0, 0))
+                surface.blit(pygame.transform.scale(burn.full(i), (LOW_W, LOW_H)), (0, 0))
             else:
                 veil = pygame.Surface((LOW_W, LOW_H))
                 veil.fill(INK)

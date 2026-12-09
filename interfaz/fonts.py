@@ -64,9 +64,18 @@ def _anchor_rect(size, pos, anchor):
     return r
 
 
+_size_cache = {}
+
+
 def measure(text, size, kind='gothic'):
-    font = gothic(size) if kind == 'gothic' else pixel(size)
-    return font.size(text)
+    key = (text, size, kind)
+    hit = _size_cache.get(key)
+    if hit is None:
+        font = gothic(size) if kind == 'gothic' else pixel(size)
+        if len(_size_cache) > 2000:
+            _size_cache.clear()
+        hit = _size_cache[key] = font.size(text)
+    return hit
 
 
 def text(surface, txt, color, size, pos, anchor='topleft', kind='gothic', alpha=255, measure_text=None, outline=True):
@@ -100,15 +109,33 @@ def flush(window, scale, offset):
         w, h = font.size(full)
         r = pygame.Rect(0, 0, w, h)
         setattr(r, anchor, (int(pos[0] * scale + offset[0]), int(pos[1] * scale + offset[1])))
-        img = font.render(txt, aa, color)
+        img, dark = _rendered(font, txt, aa, color, px, kind, outline)
         if outline:
-            dark = font.render(txt, aa, (8, 5, 8))
             k = max(1, int(scale // 2))
             if alpha < 255:
+                dark = dark.copy()
                 dark.set_alpha(int(alpha))
             for dx, dy in ((-k, 0), (k, 0), (0, -k), (0, k), (k, k)):
                 window.blit(dark, (r.x + dx, r.y + dy))
         if alpha < 255:
+            img = img.copy()
             img.set_alpha(int(alpha))
         window.blit(img, r.topleft)
     _queue.clear()
+
+
+_rendered_cache = {}
+
+
+def _rendered(font, txt, aa, color, px, kind, outline):
+    """Texto ya dibujado (y su sombra): el HUD repite los mismos textos cada cuadro y dibujarlos de nuevo
+    con antialias era de lo más lento en la versión web."""
+    key = (txt, tuple(color), px, kind, outline)
+    hit = _rendered_cache.get(key)
+    if hit is None:
+        img = font.render(txt, aa, color)
+        dark = font.render(txt, aa, (8, 5, 8)) if outline else None
+        if len(_rendered_cache) > 400:
+            _rendered_cache.clear()
+        hit = _rendered_cache[key] = (img, dark)
+    return hit

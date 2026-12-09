@@ -1,9 +1,10 @@
 """Biblioteca de música: archivos de music/ o, si faltan, pistas sintetizadas."""
 import os
+import sys
 import pygame
 from config import MUSIC_DIR
 from musicSynth import track, SYNTH
-from musicTrack import MusicTrack
+from musicTrack import MusicTrack, StreamTrack
 from adaptiveMusic import AdaptiveMusic
 
 
@@ -32,6 +33,9 @@ class MusicLibrary:
             if key in self.cache:
                 return self.cache[key]
             sound = None
+            if key in self.files and sys.platform == 'emscripten':     # en la web: se lee de a poco
+                self.cache[key] = StreamTrack(self.files[key])
+                return self.cache[key]
             if key in self.files:
                 try:
                     sound = pygame.mixer.Sound(self.files[key])

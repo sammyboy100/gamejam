@@ -21,7 +21,7 @@ class Alabardero(Soldier):
             self.vx = (-1 if player.x > self.x else 1) * 160
             self.vy = -120
             self.set_state('hurt', 0.25)          # usa la animación de retroceso
-            world.texts.add('¡Ja!', self.x, self.y - self.h - 6, (200, 190, 170), 0.8, 8)
+            world.texts.add('¡Ja!', self.x, self.y - self.h - 6, (200, 190, 170), 0.8, 8, shout=True)
         super().update(dt, player, world)
 
     def start_attack(self, world, player):

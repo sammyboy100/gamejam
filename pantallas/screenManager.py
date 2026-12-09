@@ -24,6 +24,11 @@ class ScreenManager:
         self.music = MusicLibrary(self.sounds)
         self.settings = Settings()
         self.sounds.set_volumes(self.settings['music'], self.settings['sfx'])
+        # Todo lo que se dibuja se carga ahora, una vez: si se carga en plena pelea, la versión web se traba.
+        from spriteSheet import SpriteSheet
+        from effectSheet import EffectSheet
+        SpriteSheet.warm_all()
+        EffectSheet.warm_all()
         with open(os.path.join(DATA_DIR, 'story.json'), encoding='utf-8') as f:
             self.story = json.load(f)
         self.title = ScreenTitle(window, self.state, self.sounds, self.music, self.settings)
@@ -60,7 +65,7 @@ class ScreenManager:
             self.state.difficulty, self.state.max_deaths = lv['id'], lv['deaths']
             self.cinematic.play(self.story['intro'], 'play_0', track='menu')
             return self.cinematic
-        if name.startswith('jump_'):          # atajo de pruebas desde el menú: entrar a un nivel sin jugar los anteriores
+        if name.startswith('jump_'):          # solo para las pruebas automáticas: entrar a un nivel sin jugar los anteriores
             i = min(int(name.split('_')[1]), len(self.game.zones) - 1)
             self.state.reset()
             import difficulty
