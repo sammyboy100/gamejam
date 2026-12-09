@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) shadow/shadow-flames",
+ "fps": 30,
+ "loop": true,
+ "frames": 72,
+ "size": [
+  104,
+  112
+ ],
+ "pivot": [
+  52,
+  102
+ ],
+ "columns": 9
+}

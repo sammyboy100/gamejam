@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) scifi/energy-core (versi\u00f3n InCARRY)",
+ "fps": 30,
+ "loop": true,
+ "frames": 72,
+ "size": [
+  112,
+  100
+ ],
+ "pivot": [
+  56,
+  88
+ ],
+ "columns": 9
+}

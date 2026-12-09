@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) melee/double-slash",
+ "fps": 30,
+ "loop": false,
+ "frames": 25,
+ "size": [
+  164,
+  108
+ ],
+ "pivot": [
+  44,
+  92
+ ],
+ "columns": 5
+}

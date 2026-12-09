@@ -1,0 +1,21 @@
+LÁMINAS DE GUAMÁN POMA PARA LAS CINEMÁTICAS
+============================================
+
+Si esta carpeta está vacía, el juego dibuja sus propias escenas en el mismo
+estilo (tinta sobre papel). Si pones aquí los dibujos reales, el juego los usa
+solos: los pasa a la paleta del juego, los pixela y les hace el paneo lento.
+
+Pon los archivos con ESTOS nombres (pueden ser .jpg o .png):
+
+  quipucamayoc.jpg   El "Contador mayor y tesorero" (el señor con el quipu). Página 360.
+  chasqui.jpg        Los chasquis corriendo por el camino. Página 350 o 825.
+  huaca.jpg          "Ídolos y huacas" (cualquiera de las láminas de huacas). Páginas 264–275.
+  barcos.jpg         Los barcos españoles llegando por el mar (página 371 o 373).
+  cajamarca.jpg      Atahualpa en Cajamarca con Pizarro y el fraile Valverde. Página 386.
+
+Dónde bajarlos (dominio público, 1615):
+  - Biblioteca Real de Dinamarca:  poma.kb.dk  (botón "Table of drawings")
+  - Wikimedia Commons: busca "Guaman Poma" + el tema (ej. "Guaman Poma chasqui")
+
+Crédito: Felipe Guamán Poma de Ayala, El primer nueva corónica y buen gobierno (1615),
+Biblioteca Real de Dinamarca, GKS 2232 4º.

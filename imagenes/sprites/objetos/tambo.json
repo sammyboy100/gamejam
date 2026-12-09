@@ -1,0 +1,16 @@
+{
+ "apagado": {
+  "file": "tambo_apagado.png",
+  "ax": 47,
+  "ay": 52,
+  "w": 95,
+  "h": 52
+ },
+ "encendido": {
+  "file": "tambo_encendido.png",
+  "ax": 46,
+  "ay": 52,
+  "w": 92,
+  "h": 52
+ }
+}

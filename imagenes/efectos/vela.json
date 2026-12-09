@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) fire/llama-vela (versi\u00f3n InCARRY)",
+ "fps": 30,
+ "loop": true,
+ "frames": 120,
+ "size": [
+  24,
+  30
+ ],
+ "pivot": [
+  12,
+  24
+ ],
+ "columns": 13
+}

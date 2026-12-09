@@ -1,0 +1,51 @@
+{
+ "quieto": {
+  "file": "anda_quieto.png",
+  "ax": 26,
+  "ay": 62,
+  "w": 73,
+  "h": 62
+ },
+ "caminar1": {
+  "file": "anda_caminar1.png",
+  "ax": 26,
+  "ay": 60,
+  "w": 62,
+  "h": 60
+ },
+ "caminar2": {
+  "file": "anda_caminar2.png",
+  "ax": 29,
+  "ay": 62,
+  "w": 72,
+  "h": 62
+ },
+ "preparar": {
+  "file": "anda_preparar.png",
+  "ax": 12,
+  "ay": 62,
+  "w": 65,
+  "h": 62
+ },
+ "atacar": {
+  "file": "anda_atacar.png",
+  "ax": 26,
+  "ay": 62,
+  "w": 75,
+  "h": 62
+ },
+ "herido": {
+  "file": "anda_herido.png",
+  "ax": 28,
+  "ay": 62,
+  "w": 75,
+  "h": 62
+ },
+ "muerte": {
+  "file": "anda_muerte.png",
+  "ax": 27,
+  "ay": 50,
+  "w": 75,
+  "h": 50
+ }
+}

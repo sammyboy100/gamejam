@@ -6,3 +6,8 @@ venv/
 .DS_Store
 _to_delete/
 build/
+kimsa_web/
+.wrangler/
+save.json
+settings.json
+/python

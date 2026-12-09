@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) spawn/soul-rise",
+ "fps": 30,
+ "loop": false,
+ "frames": 97,
+ "size": [
+  96,
+  140
+ ],
+ "pivot": [
+  48,
+  126
+ ],
+ "columns": 12
+}

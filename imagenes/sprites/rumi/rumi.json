@@ -1,0 +1,23 @@
+{
+ "quieto": {
+  "file": "rumi_quieto.png",
+  "ax": 15,
+  "ay": 56,
+  "w": 32,
+  "h": 56
+ },
+ "preparar": {
+  "file": "rumi_preparar.png",
+  "ax": 25,
+  "ay": 63,
+  "w": 48,
+  "h": 63
+ },
+ "atacar": {
+  "file": "rumi_atacar.png",
+  "ax": 34,
+  "ay": 51,
+  "w": 68,
+  "h": 51
+ }
+}

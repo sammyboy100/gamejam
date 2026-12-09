@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) holy/luz-coca (versi\u00f3n InCARRY)",
+ "fps": 30,
+ "loop": false,
+ "frames": 58,
+ "size": [
+  80,
+  104
+ ],
+ "pivot": [
+  40,
+  92
+ ],
+ "columns": 9
+}

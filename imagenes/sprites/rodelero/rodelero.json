@@ -1,0 +1,51 @@
+{
+ "caminar1": {
+  "file": "rodelero_caminar1.png",
+  "ax": 27,
+  "ay": 57,
+  "w": 50,
+  "h": 58
+ },
+ "caminar2": {
+  "file": "rodelero_caminar2.png",
+  "ax": 28,
+  "ay": 56,
+  "w": 47,
+  "h": 56
+ },
+ "muerte": {
+  "file": "rodelero_muerte.png",
+  "ax": 43,
+  "ay": 40,
+  "w": 89,
+  "h": 40
+ },
+ "quieto": {
+  "file": "rodelero_quieto.png",
+  "ax": 26,
+  "ay": 56,
+  "w": 49,
+  "h": 56
+ },
+ "preparar": {
+  "file": "rodelero_preparar.png",
+  "ax": 21,
+  "ay": 56,
+  "w": 40,
+  "h": 56
+ },
+ "atacar": {
+  "file": "rodelero_atacar.png",
+  "ax": 23,
+  "ay": 55,
+  "w": 68,
+  "h": 55
+ },
+ "herido": {
+  "file": "rodelero_herido.png",
+  "ax": 27,
+  "ay": 54,
+  "w": 52,
+  "h": 54
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "purifica1": {
+  "frames": [
+   "purifica1_0.png",
+   "purifica1_1.png",
+   "purifica1_2.png",
+   "purifica1_3.png",
+   "purifica1_4.png",
+   "purifica1_5.png"
+  ],
+  "ax": 30,
+  "ay": 70
+ },
+ "purifica2": {
+  "frames": [
+   "purifica2_0.png",
+   "purifica2_1.png",
+   "purifica2_2.png",
+   "purifica2_3.png",
+   "purifica2_4.png",
+   "purifica2_5.png"
+  ],
+  "ax": 26,
+  "ay": 68
+ },
+ "destruye1": {
+  "frames": [
+   "destruye1_0.png",
+   "destruye1_1.png",
+   "destruye1_2.png",
+   "destruye1_3.png",
+   "destruye1_4.png",
+   "destruye1_5.png"
+  ],
+  "ax": 23,
+  "ay": 66
+ },
+ "destruye2": {
+  "frames": [
+   "destruye2_0.png",
+   "destruye2_1.png",
+   "destruye2_2.png",
+   "destruye2_3.png",
+   "destruye2_4.png",
+   "destruye2_5.png"
+  ],
+  "ax": 29,
+  "ay": 64
+ }
+}

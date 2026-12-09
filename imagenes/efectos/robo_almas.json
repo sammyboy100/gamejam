@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) shadow/soul-drain",
+ "fps": 30,
+ "loop": true,
+ "frames": 96,
+ "size": [
+  208,
+  120
+ ],
+ "pivot": [
+  40,
+  110
+ ],
+ "columns": 8
+}

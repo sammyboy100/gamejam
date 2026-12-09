@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) holy/sunburst",
+ "fps": 30,
+ "loop": true,
+ "frames": 120,
+ "size": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  64
+ ],
+ "columns": 11
+}

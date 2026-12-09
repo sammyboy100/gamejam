@@ -1,0 +1,44 @@
+{
+ "quieto": {
+  "file": "huaca2_quieto.png",
+  "ax": 7,
+  "ay": 58,
+  "w": 38,
+  "h": 58
+ },
+ "preparar": {
+  "file": "huaca2_preparar.png",
+  "ax": 9,
+  "ay": 59,
+  "w": 40,
+  "h": 59
+ },
+ "atacar": {
+  "file": "huaca2_atacar.png",
+  "ax": 9,
+  "ay": 55,
+  "w": 67,
+  "h": 55
+ },
+ "herido": {
+  "file": "huaca2_herido.png",
+  "ax": 18,
+  "ay": 56,
+  "w": 52,
+  "h": 56
+ },
+ "arrodillada": {
+  "file": "huaca2_arrodillada.png",
+  "ax": 22,
+  "ay": 52,
+  "w": 69,
+  "h": 52
+ },
+ "sana": {
+  "file": "huaca2_sana.png",
+  "ax": 14,
+  "ay": 50,
+  "w": 57,
+  "h": 50
+ }
+}

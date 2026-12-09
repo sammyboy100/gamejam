@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) impacts/ground-slam",
+ "fps": 30,
+ "loop": false,
+ "frames": 97,
+ "size": [
+  288,
+  208
+ ],
+ "pivot": [
+  144,
+  164
+ ],
+ "columns": 9
+}

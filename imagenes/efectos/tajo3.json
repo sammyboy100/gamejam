@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) melee/heavy-cleave",
+ "fps": 30,
+ "loop": false,
+ "frames": 58,
+ "size": [
+  208,
+  116
+ ],
+ "pivot": [
+  68,
+  96
+ ],
+ "columns": 6
+}

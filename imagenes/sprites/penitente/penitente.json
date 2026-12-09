@@ -1,0 +1,51 @@
+{
+ "quieto": {
+  "file": "penitente_quieto.png",
+  "ax": 31,
+  "ay": 70,
+  "w": 44,
+  "h": 70
+ },
+ "caminar1": {
+  "file": "penitente_caminar1.png",
+  "ax": 33,
+  "ay": 67,
+  "w": 86,
+  "h": 67
+ },
+ "caminar2": {
+  "file": "penitente_caminar2.png",
+  "ax": 17,
+  "ay": 70,
+  "w": 46,
+  "h": 70
+ },
+ "preparar": {
+  "file": "penitente_preparar.png",
+  "ax": 20,
+  "ay": 70,
+  "w": 56,
+  "h": 70
+ },
+ "atacar": {
+  "file": "penitente_atacar.png",
+  "ax": 27,
+  "ay": 69,
+  "w": 115,
+  "h": 69
+ },
+ "herido": {
+  "file": "penitente_herido.png",
+  "ax": 44,
+  "ay": 68,
+  "w": 85,
+  "h": 68
+ },
+ "muerte": {
+  "file": "penitente_muerte.png",
+  "ax": 21,
+  "ay": 52,
+  "w": 90,
+  "h": 52
+ }
+}

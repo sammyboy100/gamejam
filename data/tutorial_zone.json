@@ -1,0 +1,157 @@
+{
+  "id": "tutorial",
+  "title": "Entrenamiento",
+  "subtitle": "el quipu recuerda cómo pelear",
+  "background": "camino",
+  "music_calm": "zona1_calma",
+  "music_fight": "zona1_pelea",
+  "width": 2250,
+  "platforms": [
+    [
+      330,
+      196,
+      90,
+      "puente"
+    ],
+    [
+      450,
+      172,
+      60
+    ],
+    {
+      "x": 1980,
+      "y": 180,
+      "w": 56,
+      "realm": "muertos"
+    }
+  ],
+  "waves": [
+    {
+      "trigger_x": 560,
+      "enemies": [
+        {
+          "type": "alabardero",
+          "x": 780
+        }
+      ]
+    },
+    {
+      "trigger_x": 860,
+      "enemies": [
+        {
+          "type": "alabardero",
+          "x": 1060
+        },
+        {
+          "type": "alabardero",
+          "x": 1110
+        },
+        {
+          "type": "alabardero",
+          "x": 1160
+        }
+      ]
+    },
+    {
+      "trigger_x": 1240,
+      "enemies": [
+        {
+          "type": "rodelero",
+          "x": 1460
+        }
+      ]
+    },
+    {
+      "trigger_x": 1580,
+      "enemies": [
+        {
+          "type": "arcabucero",
+          "x": 1820
+        }
+      ]
+    },
+    {
+      "trigger_x": 1900,
+      "enemies": [
+        {
+          "type": "huaca",
+          "x": 1960
+        }
+      ]
+    }
+  ],
+  "hints": [
+    [
+      0,
+      "[A] [D] para caminar. Avanza hacia la derecha."
+    ],
+    [
+      230,
+      "[W] o [ESPACIO] para saltar. Mantén apretado para saltar más alto. Sube a las piedras."
+    ],
+    [
+      520,
+      "[J] o [Z]: latigazo de quipu. Tres seguidos hacen un combo: el tercero pega doble."
+    ],
+    [
+      700,
+      "Cada golpe llena tu Kallpa (la barra dorada). Cuando esté llena, [L] lanza el golpe de Inti."
+    ],
+    [
+      840,
+      "Solo dos soldados atacan a la vez; los demás esperan su turno. [K] o [X]: esquivar cuando brille su arma."
+    ],
+    [
+      900,
+      "Combos: esquiva [K] y aprieta [J] enseguida para una EMBESTIDA. En el aire, [S] + [J] es el GOLPE DE CÓNDOR: caes en picada y la onda golpea a todos alrededor."
+    ],
+    [
+      1000,
+      "[H]: masca coca de tu chuspa (3 cargas) y recuperas vida, pero quedas quieto un instante. Los enemigos sueltan hojas y los tambos la rellenan."
+    ],
+    [
+      1030,
+      "[O] o [V] (mantén): cubrirte con el quipu. Bloquea de frente, pero gasta aguante (la barrita sobre tu cabeza)."
+    ],
+    [
+      1110,
+      "Cubre justo antes del golpe: parry. El enemigo queda aturdido; pulsa [E] (penitencia) para ejecutarlo. También a los malheridos."
+    ],
+    [
+      1220,
+      "El rodelero para los golpes de frente. Sáltalo y pégale por la espalda, o espera a que ataque."
+    ],
+    [
+      1560,
+      "[S] o [FLECHA ABAJO]: agacharte. El disparo del arcabucero te pasa por encima."
+    ],
+    [
+      1880,
+      "Huaca enferma: véncela y elige. [J] la destruye, [E] la purifica con 30 de Kallpa."
+    ],
+    [
+      1950,
+      "[Q]: eres medio muerto, puedes cruzar al Ukhu Pacha. Allí aparecen plataformas y quipus ocultos: los quipus guardan la memoria, tócalos para leerla."
+    ],
+    [
+      2120,
+      "[U] llama a Rumiñahui, [I] a Quisquis. Sus golpes también te dañan si estás en el círculo dorado."
+    ]
+  ],
+  "door": "puerta1",
+  "barriers": [
+    {
+      "x": 2080
+    }
+  ],
+  "quipus": [
+    {
+      "x": 2005,
+      "y": 180,
+      "realm": "muertos",
+      "title": "Tu primer quipu",
+      "text": "Las cuerdas recuerdan lo que los hombres olvidan. Búscalas en cada camino."
+    }
+  ],
+  "mission": "Entrenamiento: aprende a pelear con el quipu"
+}

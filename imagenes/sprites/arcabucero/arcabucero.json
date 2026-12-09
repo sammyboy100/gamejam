@@ -1,0 +1,51 @@
+{
+ "quieto": {
+  "file": "arcabucero_quieto.png",
+  "ax": 27,
+  "ay": 56,
+  "w": 43,
+  "h": 56
+ },
+ "caminar1": {
+  "file": "arcabucero_caminar1.png",
+  "ax": 20,
+  "ay": 54,
+  "w": 41,
+  "h": 54
+ },
+ "caminar2": {
+  "file": "arcabucero_caminar2.png",
+  "ax": 24,
+  "ay": 56,
+  "w": 45,
+  "h": 56
+ },
+ "preparar": {
+  "file": "arcabucero_preparar.png",
+  "ax": 15,
+  "ay": 57,
+  "w": 65,
+  "h": 57
+ },
+ "atacar": {
+  "file": "arcabucero_atacar.png",
+  "ax": 27,
+  "ay": 56,
+  "w": 91,
+  "h": 56
+ },
+ "herido": {
+  "file": "arcabucero_herido.png",
+  "ax": 20,
+  "ay": 54,
+  "w": 58,
+  "h": 54
+ },
+ "muerte": {
+  "file": "arcabucero_muerte.png",
+  "ax": 44,
+  "ay": 28,
+  "w": 82,
+  "h": 28
+ }
+}

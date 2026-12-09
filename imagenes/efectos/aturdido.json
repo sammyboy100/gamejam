@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) status/stunned",
+ "fps": 30,
+ "loop": true,
+ "frames": 60,
+ "size": [
+  60,
+  64
+ ],
+ "pivot": [
+  30,
+  56
+ ],
+ "columns": 8
+}

@@ -1,0 +1,577 @@
+[
+  {
+    "id": "qhapaq",
+    "title": "Qhapaq Ñan",
+    "subtitle": "el camino de los apus",
+    "background": "camino",
+    "width": 1700,
+    "platforms": [
+      [
+        560,
+        196,
+        90,
+        "puente"
+      ],
+      {
+        "x": 760,
+        "y": 186,
+        "w": 56,
+        "realm": "muertos"
+      },
+      {
+        "x": 830,
+        "y": 152,
+        "w": 56,
+        "realm": "muertos"
+      },
+      [
+        1230,
+        190,
+        80
+      ],
+      [
+        1370,
+        170,
+        60
+      ]
+    ],
+    "waves": [
+      {
+        "trigger_x": 60,
+        "enemies": [
+          {
+            "type": "alabardero",
+            "x": 430
+          },
+          {
+            "type": "alabardero",
+            "x": 520
+          }
+        ]
+      },
+      {
+        "trigger_x": 480,
+        "enemies": [
+          {
+            "type": "huaca",
+            "x": 690
+          },
+          {
+            "type": "rodelero",
+            "x": 900
+          }
+        ]
+      },
+      {
+        "trigger_x": 1020,
+        "enemies": [
+          {
+            "type": "arcabucero",
+            "x": 1400,
+            "y": 170
+          },
+          {
+            "type": "huaca",
+            "x": 1250,
+            "y": 190
+          },
+          {
+            "type": "alabardero",
+            "x": 1320
+          }
+        ]
+      },
+      {
+        "trigger_x": 1350,
+        "enemies": [
+          {
+            "type": "alabardero",
+            "x": 1560
+          },
+          {
+            "type": "rodelero",
+            "x": 1600
+          },
+          {
+            "type": "alabardero",
+            "x": 1640
+          }
+        ]
+      },
+      {
+        "trigger_x": 1470,
+        "boss": "anda",
+        "enemies": [
+          {
+            "type": "anda",
+            "x": 1600
+          }
+        ]
+      }
+    ],
+    "hints": [
+      [
+        70,
+        "[J] látigo   [K] esquivar   [W] saltar   [S] agacharte   [L] golpe de Inti (con la Kallpa llena)"
+      ],
+      [
+        190,
+        "[H]: masca coca para recuperar vida. Junta hojas de los enemigos caídos; los tambos llenan tu chuspa."
+      ],
+      [
+        300,
+        "[O] (mantén) cubrirte. Si cubres justo antes del golpe es un parry. Con el enemigo aturdido: [E] penitencia"
+      ],
+      [
+        500,
+        "Huaca enferma: véncela y decide. [J] la destruye, [E] la purifica (cuesta Kallpa)."
+      ],
+      [
+        720,
+        "[Q]: eres medio muerto y puedes cruzar al Ukhu Pacha (gasta Kallpa). Allá arriba alguien dejó un quipu."
+      ],
+      [
+        960,
+        "Una empalizada cierra el camino. En el mundo de los muertos no existe: pulsa [Q]."
+      ],
+      [
+        1340,
+        "Los guardias de Rumiñahui. Véncelos y la puerta se abrirá."
+      ],
+      [
+        1470,
+        "Rumiñahui, tras la reja: «¡Es el Anda del Santo! ¡Esquiva su cruz y rompe su guardia!»"
+      ]
+    ],
+    "music_calm": "zona1_calma",
+    "music_fight": "zona1_pelea",
+    "door": "puerta1",
+    "barriers": [
+      {
+        "x": 1000
+      }
+    ],
+    "quipus": [
+      {
+        "x": 858,
+        "y": 152,
+        "realm": "muertos",
+        "title": "Quipu sin nombre · I",
+        "text": "Desde el mar llegaron barcos. Muchos creyeron que era Viracocha, que volvía. Yo también lo creí, un tiempo.",
+        "camino": "Sigue el Qhapaq Ñan. Más adelante tienen preso al general Rumiñahui."
+      },
+      {
+        "x": 1400,
+        "y": 170,
+        "title": "Quipu sin nombre · II",
+        "text": "Los enemigos del Inca les creyeron y pelearon a su lado. Aun así no podían vencernos. Entonces apareció el Fraile Negro.",
+        "camino": "Vence a los guardias y abre la reja: Rumiñahui sabe dónde está el templo."
+      }
+    ],
+    "tambos": [
+      {
+        "x": 1290
+      }
+    ],
+    "mission": "Misión 1: libera al general Rumiñahui"
+  },
+  {
+    "id": "huaca",
+    "ambiente": [
+      "luz:z2_luz",
+      "niebla"
+    ],
+    "title": "Templo del Sol",
+    "subtitle": "profanado por los extranjeros",
+    "background": "huaca",
+    "width": 1600,
+    "platforms": [
+      [
+        300,
+        190,
+        70
+      ],
+      [
+        520,
+        170,
+        70
+      ],
+      {
+        "x": 640,
+        "y": 140,
+        "w": 60,
+        "realm": "muertos"
+      },
+      [
+        760,
+        188,
+        90
+      ],
+      [
+        1000,
+        168,
+        70
+      ]
+    ],
+    "waves": [
+      {
+        "trigger_x": 60,
+        "enemies": [
+          {
+            "type": "arcabucero",
+            "x": 335,
+            "y": 190
+          },
+          {
+            "type": "alabardero",
+            "x": 450,
+            "corroido": true
+          },
+          {
+            "type": "huaca",
+            "x": 555,
+            "y": 170
+          }
+        ]
+      },
+      {
+        "trigger_x": 420,
+        "enemies": [
+          {
+            "type": "arcabucero",
+            "x": 805,
+            "y": 188
+          },
+          {
+            "type": "rodelero",
+            "x": 720
+          },
+          {
+            "type": "alabardero",
+            "x": 790,
+            "corroido": true
+          }
+        ]
+      },
+      {
+        "trigger_x": 900,
+        "enemies": [
+          {
+            "type": "huaca",
+            "x": 1030,
+            "y": 168
+          },
+          {
+            "type": "rodelero",
+            "x": 1150,
+            "corroido": true
+          }
+        ]
+      },
+      {
+        "trigger_x": 1150,
+        "boss": "otorongo",
+        "enemies": [
+          {
+            "type": "otorongo",
+            "x": 1450
+          }
+        ]
+      }
+    ],
+    "hints": [
+      [
+        80,
+        "[U]: Rumiñahui lanza piedras con su honda. Ojo: si estás donde caen, también te golpean."
+      ],
+      [
+        430,
+        "Los soldados con oro maldito solo se hieren desde el Ukhu Pacha ([Q])."
+      ],
+      [
+        860,
+        "Cuando brille la mecha del arcabucero, agáchate ([S]) o cruza al otro mundo."
+      ]
+    ],
+    "music_calm": "zona2_calma",
+    "music_fight": "zona2_pelea",
+    "platform_style": "madera",
+    "door": "puerta2",
+    "barriers": [
+      {
+        "x": 880
+      }
+    ],
+    "quipus": [
+      {
+        "x": 665,
+        "y": 140,
+        "realm": "muertos",
+        "title": "Quipu sin nombre · III",
+        "text": "El Fraile les dio poder. En Cajamarca arrancaron la cabeza del Inca, y la tierra se quedó sin voz.",
+        "camino": "Las huacas están enfermas. Destruirlas es fácil; purificarlas cuesta Kallpa."
+      },
+      {
+        "x": 1030,
+        "y": 168,
+        "title": "Quipu sin nombre · IV",
+        "text": "Los enemigos del Inca adoraron al dios tigre. Poco a poco nos corrompimos: los nuestros y los españoles por igual.",
+        "camino": "Quisquis espera libre más adelante. Con él, baja a Cajamarca."
+      }
+    ],
+    "tambos": [
+      {
+        "x": 1085
+      }
+    ],
+    "mission": "Misión 2: libera al general Quisquis"
+  },
+  {
+    "id": "cajamarca",
+    "title": "Cajamarca",
+    "subtitle": "donde adoran al dios tigre",
+    "width": 1600,
+    "background": "cajamarca",
+    "music_calm": "zona1_calma",
+    "music_fight": "zona1_pelea",
+    "platforms": [
+      [
+        300,
+        192,
+        80
+      ],
+      {
+        "x": 560,
+        "y": 170,
+        "w": 56,
+        "realm": "muertos"
+      },
+      {
+        "x": 640,
+        "y": 140,
+        "w": 56,
+        "realm": "muertos"
+      },
+      [
+        880,
+        186,
+        90
+      ]
+    ],
+    "waves": [
+      {
+        "trigger_x": 60,
+        "enemies": [
+          {
+            "type": "chasqui",
+            "x": 380
+          },
+          {
+            "type": "chasqui",
+            "x": 420
+          },
+          {
+            "type": "chasqui",
+            "x": 455
+          }
+        ]
+      },
+      {
+        "trigger_x": 470,
+        "enemies": [
+          {
+            "type": "alabardero",
+            "x": 720
+          },
+          {
+            "type": "rodelero",
+            "x": 780
+          },
+          {
+            "type": "arcabucero",
+            "x": 910,
+            "y": 186
+          }
+        ]
+      },
+      {
+        "trigger_x": 920,
+        "enemies": [
+          {
+            "type": "chasqui",
+            "x": 1060
+          },
+          {
+            "type": "huaca",
+            "x": 1120
+          },
+          {
+            "type": "alabardero",
+            "x": 1180,
+            "corroido": true
+          },
+          {
+            "type": "chasqui",
+            "x": 1100
+          }
+        ]
+      },
+      {
+        "trigger_x": 1260,
+        "boss": "viracocha",
+        "enemies": [
+          {
+            "type": "falsoviracocha",
+            "x": 1460
+          }
+        ]
+      }
+    ],
+    "door": "puerta2",
+    "barriers": [
+      {
+        "x": 1000
+      }
+    ],
+    "quipus": [
+      {
+        "x": 665,
+        "y": 140,
+        "realm": "muertos",
+        "title": "Quipu sin nombre · V",
+        "text": "Los quipucamayoc fuimos la última resistencia. Anudamos entre la vida y la muerte al que el mito llamaba Inkarry.",
+        "camino": "El dios tigre tiene tres bocas. Córtale los nudos cuando baje a golpear el suelo."
+      },
+      {
+        "x": 905,
+        "y": 186,
+        "title": "Quipu sin nombre · VI",
+        "text": "El Fraile guarda el alma del Inca en el Ukhu Pacha, más allá del último atardecer. No sabrás mi nombre. Basta con que alguien recuerde.",
+        "camino": "Cruza el ocaso y entra en la cueva. Rompe las cadenas."
+      }
+    ],
+    "tambos": [
+      {
+        "x": 1220
+      }
+    ],
+    "hints": [
+      [
+        60,
+        "Chasquis poseídos por el rumor: corren a juntarse. Golpea al que se adelanta antes de que lleguen todos."
+      ],
+      [
+        470,
+        "Los soldados vivos son sombras en el Ukhu Pacha: allá no puedes herirlos. Pelea con ellos aquí."
+      ],
+      [
+        980,
+        "Otra empalizada. Cruza al Ukhu Pacha con [Q]; arriba hay un quipu escondido."
+      ],
+      [
+        1250,
+        "El Falso Viracocha flota fuera de tu alcance. Cuando baje a golpear el suelo, corta sus tres nudos."
+      ]
+    ],
+    "mission": "Misión 3: calla las tres bocas del dios tigre"
+  },
+  {
+    "id": "ocaso",
+    "title": "El último atardecer",
+    "subtitle": "la boca del Ukhu Pacha",
+    "background": "ocaso",
+    "silueta": true,
+    "width": 1150,
+    "platforms": [],
+    "waves": [
+      {
+        "trigger_x": 200,
+        "enemies": [
+          {
+            "type": "penitente",
+            "x": 520
+          }
+        ]
+      },
+      {
+        "trigger_x": 560,
+        "enemies": [
+          {
+            "type": "penitente",
+            "x": 860
+          },
+          {
+            "type": "penitente",
+            "x": 930
+          }
+        ]
+      }
+    ],
+    "hints": [
+      [
+        40,
+        "Inti se apaga detrás de los cerros. Desde aquí, solo sombras."
+      ],
+      [
+        620,
+        "Penitentes del Fraile cuidan la boca del Ukhu Pacha. Que ninguno te siga adentro."
+      ]
+    ],
+    "music_calm": "lament",
+    "music_fight": null,
+    "door": "cueva",
+    "mission": "Misión 4: llega a la boca del Ukhu Pacha"
+  },
+  {
+    "id": "ukhu",
+    "ambiente": [
+      "niebla_morada"
+    ],
+    "fuegos": [
+      {
+        "x": 22,
+        "tipo": "antorcha"
+      },
+      {
+        "x": 458,
+        "tipo": "antorcha"
+      }
+    ],
+    "jaula": {
+      "x": 410
+    },
+    "title": "Ukhu Pacha",
+    "subtitle": "donde el Fraile guarda al Inca",
+    "background": "ukhu",
+    "width": 480,
+    "platforms": [
+      [
+        52,
+        182,
+        60
+      ],
+      [
+        368,
+        182,
+        60
+      ]
+    ],
+    "waves": [
+      {
+        "trigger_x": 0,
+        "boss": "fraile",
+        "enemies": []
+      }
+    ],
+    "hints": [
+      [
+        0,
+        "Su escudo resiste los golpes, pero llenan tu Kallpa. Con la Kallpa llena, [L]: el Rugido del Otorongo."
+      ]
+    ],
+    "music_calm": "jefe_f1",
+    "music_fight": null,
+    "door": "portal",
+    "mission": "Misión final: rompe las cadenas y libera el alma del Inca"
+  }
+]

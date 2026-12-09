@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) shadow/hex-sigil",
+ "fps": 30,
+ "loop": false,
+ "frames": 127,
+ "size": [
+  168,
+  128
+ ],
+ "pivot": [
+  84,
+  112
+ ],
+ "columns": 10
+}

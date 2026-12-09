@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) weather/fog",
+ "fps": 6,
+ "loop": true,
+ "frames": 72,
+ "size": [
+  320,
+  180
+ ],
+ "pivot": [
+  160,
+  170
+ ],
+ "columns": 7
+}

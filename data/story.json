@@ -1,11 +1,398 @@
 {
   "intro": [
-    {"big": "一人", "lines": ["Reino de Wei, hace más de 2000 años. Antes de partir de viaje, el ministro Pang Cong le pregunta al rey:"], "say": ["—Si una persona le dijera que hay un tigre en el mercado, ¿le creería?", "—No —responde el rey."]},
-    {"big": "二人", "lines": [], "say": ["—¿Y si se lo dijeran dos personas?", "—Empezaría a dudar."]},
-    {"big": "三人成虎", "lines": ["En el mercado no hay tigres. Pero si tres personas lo dicen, el tigre existe.", "Tú eres aprendiz de Pang Cong y vas a demostrarlo con las reglas del pueblo:", "Nace un creyente si exactamente 3 vecinos creen el rumor. Sigue creyendo con 2 o 3. Olvida con menos de 2 o más de 3.", "Tienes como máximo 5 minutos para los 5 actos (depende de la dificultad). El reloj se detiene mientras lees."], "say": ["—¿Y si fueran tres?", "—Entonces lo creería."]}
+    {
+      "type": "scene",
+      "image": "cine_01_imperio",
+      "pan": [
+        0.0,
+        0.5,
+        1.0,
+        0.5
+      ],
+      "time": 5.5,
+      "bell": true,
+      "text": "El Imperio inca era grande, y su memoria vivía en los quipus: cuerdas anudadas que no olvidaban nada."
+    },
+    {
+      "type": "scene",
+      "image": "cine_n02_barcos",
+      "pan": [
+        0.0,
+        0.5,
+        1.0,
+        0.5
+      ],
+      "time": 5.0,
+      "text": "Desde el mar llegaron barcos. Muchos creyeron que era Viracocha, que volvía."
+    },
+    {
+      "type": "scene",
+      "image": "cine_n03_alianza",
+      "pan": [
+        0.0,
+        0.5,
+        1.0,
+        0.5
+      ],
+      "flash": "crimson",
+      "time": 5.0,
+      "text": "Los enemigos del Inca les creyeron y pelearon a su lado. Aun así, no podían vencerlo."
+    },
+    {
+      "type": "scene",
+      "image": "cine_04_pacto",
+      "pan": [
+        0.2,
+        0.5,
+        0.8,
+        0.5
+      ],
+      "flash": "crimson",
+      "video": "video_04_pacto",
+      "loop": "pingpong",
+      "track": "zona2_calma",
+      "time": 5.0,
+      "text": "Entonces apareció el Fraile Negro. Les dio poder… a cambio de sus almas."
+    },
+    {
+      "type": "scene",
+      "image": "cine_05_cajamarca",
+      "pan": [
+        0.0,
+        0.4,
+        1.0,
+        0.6
+      ],
+      "time": 5.0,
+      "text": "Y en Cajamarca le arrancaron la cabeza al Inca.",
+      "flash": "crimson"
+    },
+    {
+      "type": "scene",
+      "image": "cine_07_falso_tigre",
+      "pan": [
+        0.0,
+        0.5,
+        1.0,
+        0.5
+      ],
+      "text": "Los enemigos del Inca adoraron a un dios tigre, nacido de la mentira.",
+      "time": 5.0,
+      "video": "video_07_falso_tigre",
+      "loop": "pingpong",
+      "stinger": "tigre"
+    },
+    {
+      "type": "scene",
+      "image": "cine_n07_corrupcion",
+      "pan": [
+        0.0,
+        0.5,
+        1.0,
+        0.5
+      ],
+      "text": "Y poco a poco, incas y españoles se fueron pudriendo por dentro.",
+      "time": 5.0
+    },
+    {
+      "type": "scene",
+      "image": "cine_n08_cabeza_generales",
+      "pan": [
+        0.0,
+        0.5,
+        1.0,
+        0.5
+      ],
+      "track": "menu",
+      "time": 5.0,
+      "text": "El Fraile encadenó la cabeza del Inca en el Ukhu Pacha, encerró su alma en una jaula y apresó a sus generales."
+    },
+    {
+      "type": "scene",
+      "image": "cine_n09_quipucamayoc",
+      "pan": [
+        0.0,
+        0.5,
+        1.0,
+        0.5
+      ],
+      "time": 5.5,
+      "text": "Los quipucamayoc, la última resistencia, anudaron un llamado entre la vida y la muerte…"
+    },
+    {
+      "type": "scene",
+      "video": "video_n10_despertar",
+      "image": "cine_n10_despertar",
+      "time": 6.5,
+      "text": "…y trajeron al mito: Inkarry. Su misión: liberar a Rumiñahui y Quisquis, recuperar la cabeza del Inca y devolverle algo de paz al mundo.",
+      "loop": "pingpong"
+    },
+    {
+      "type": "scene",
+      "image": "cine_11_titulo",
+      "pan": [
+        1.0,
+        0.5,
+        0.7,
+        0.5
+      ],
+      "title": true,
+      "time": 7.0,
+      "bell": true
+    }
   ],
-  "epilogue": [
-    {"big": "王", "title": "El rey recibe a Pang Cong", "lines": ["La verdad llegó tres veces al palacio antes que el chisme."], "say": ["Tú cambiaste la historia."]},
-    {"big": "史", "title": "Lo que pasó de verdad", "lines": ["Según el antiguo libro Zhan Guo Ce, las calumnias llegaron a la corte antes que Pang Cong. Cuando por fin volvió, el rey ya no quiso recibirlo."], "say": ["Tres personas hicieron un tigre. Y el rey lo creyó."]}
+  "zone_1": [
+    {
+      "type": "dialog",
+      "bg": "camino",
+      "left": "inkarry",
+      "right": "rumi",
+      "speaker": null,
+      "text": "El Anda del Santo cayó, y con ella la última reja. Entre las cadenas, una voz ronca respiró.",
+      "cont": false,
+      "flash": "gold"
+    },
+    {
+      "type": "dialog",
+      "bg": "camino",
+      "left": "inkarry",
+      "right": "rumi",
+      "speaker": "rumi",
+      "text": "¿Quién eres tú, que llevas el quipu de los muertos?",
+      "cont": true
+    },
+    {
+      "type": "dialog",
+      "bg": "camino",
+      "left": "inkarry",
+      "right": "rumi",
+      "speaker": "inkarry",
+      "text": "Me trajeron los quipucamayoc, entre la vida y la muerte. Vengo por la cabeza de tu Inca.",
+      "cont": true
+    },
+    {
+      "type": "dialog",
+      "bg": "camino",
+      "left": "inkarry",
+      "right": "rumi",
+      "speaker": "rumi",
+      "text": "La tiene el Fraile Negro. Y los enemigos del Inca ya adoran a su dios tigre. Tres voces lo hicieron nacer.",
+      "cont": true
+    },
+    {
+      "type": "dialog",
+      "bg": "camino",
+      "left": "inkarry",
+      "right": "rumi",
+      "speaker": "inkarry",
+      "text": "Entonces seremos tres voces que lo deshagan. Camina conmigo, ojo de piedra.",
+      "cont": true
+    },
+    {
+      "type": "epigraph",
+      "text": "Segunda voz: Rumiñahui, ojo de piedra.",
+      "author": "[U] la honda de Rumiñahui"
+    }
+  ],
+  "zone_2": [
+    {
+      "type": "scene",
+      "image": "cine_rescate_quisquis",
+      "pan": [
+        0.5,
+        0.1,
+        0.5,
+        0.6
+      ],
+      "flash": "gold",
+      "time": 6.5,
+      "text": "El Otorongo de Hierro cayó, y Inkarry rompió la jaula. Adentro, Quisquis seguía respirando."
+    },
+    {
+      "type": "dialog",
+      "bg": "huaca",
+      "left": "inkarry",
+      "right": "quisquis",
+      "speaker": "quisquis",
+      "text": "Tarde, guerrero del quipu. Pero no demasiado tarde.",
+      "cont": false
+    },
+    {
+      "type": "dialog",
+      "bg": "huaca",
+      "left": "inkarry",
+      "right": "quisquis",
+      "speaker": "inkarry",
+      "text": "La bestia de hierro cayó. Pero su dios sigue vivo, y lo alimenta una mentira.",
+      "cont": true
+    },
+    {
+      "type": "dialog",
+      "bg": "huaca",
+      "left": "inkarry",
+      "right": "quisquis",
+      "speaker": "quisquis",
+      "text": "Tres bocas la contaron hasta volverla bestia. ¿Con qué piensas deshacerla?",
+      "cont": true
+    },
+    {
+      "type": "dialog",
+      "bg": "huaca",
+      "left": "inkarry",
+      "right": "quisquis",
+      "speaker": "inkarry",
+      "text": "Con tres voces verdaderas: la mía, la de Rumiñahui y la tuya.",
+      "cont": true
+    },
+    {
+      "type": "dialog",
+      "bg": "huaca",
+      "left": "inkarry",
+      "right": "quisquis",
+      "speaker": "quisquis",
+      "text": "Entonces anudemos nuestras voces. Que ruja el tigre verdadero.",
+      "cont": true
+    },
+    {
+      "type": "scene",
+      "image": "cine_fusion",
+      "pan": [
+        0.5,
+        0.0,
+        0.5,
+        0.7
+      ],
+      "time": 7.0,
+      "flash": "gold",
+      "stinger": "tigre",
+      "text": "Las tres voces se anudaron en un solo quipu. Y del quipu nació el tigre verdadero."
+    },
+    {
+      "type": "dialog",
+      "bg": "huaca",
+      "left": "inkarry",
+      "right": "quisquis",
+      "speaker": "quisquis",
+      "text": "Al dios tigre lo adoran en Cajamarca, donde cayó el Inca. Antes de bajar por el Fraile, hay que callar sus tres bocas."
+    },
+    {
+      "type": "epigraph",
+      "text": "Tres voces hicieron un tigre falso. Tres voces harán el verdadero.",
+      "author": "[I] la maza de Quisquis   [L] el Rugido del Otorongo"
+    }
+  ],
+  "defeat": [
+    {
+      "type": "epigraph",
+      "text": "Tres voces hicieron un tigre. Y el tigre se comió al imperio.",
+      "author": "Wañuy"
+    }
+  ],
+  "zone_3": [
+    {
+      "type": "scene",
+      "image": "cine_falso_dios",
+      "pan": [
+        0.5,
+        0.0,
+        0.5,
+        0.6
+      ],
+      "time": 5.5,
+      "text": "El dios tigre se deshizo en hilos. Sus tres bocas se callaron para siempre."
+    },
+    {
+      "type": "scene",
+      "image": "cine_falso_dios2",
+      "pan": [
+        0.2,
+        0.5,
+        0.6,
+        0.5
+      ],
+      "time": 5.0,
+      "text": "Los que lo adoraban cayeron de rodillas. Por primera vez, nadie repitió nada."
+    },
+    {
+      "type": "scene",
+      "image": "cine_f01_fraile_bebe",
+      "pan": [
+        0.3,
+        0.2,
+        0.5,
+        0.6
+      ],
+      "time": 6.0,
+      "text": "Pero el Fraile seguía abajo, en el Ukhu Pacha, bebiendo la luz del alma del Inca. Al caer el sol, Inkarry fue a buscarlo.",
+      "respaldo": "cine_n08_cabeza_generales"
+    }
+  ],
+  "zone_4": [
+    {
+      "type": "epigraph",
+      "text": "Donde no llega Inti, la mentira tiene dueño.",
+      "author": "lo que dicen en la puna"
+    },
+    {
+      "type": "scene",
+      "image": "cine_f02_cueva",
+      "pan": [
+        0.6,
+        0.6,
+        0.3,
+        0.0
+      ],
+      "track": "menu",
+      "time": 5.5,
+      "text": "La cueva se tragó la última luz del día. Abajo, el Fraile esperaba.",
+      "respaldo": "cine_cabeza_encadenada"
+    }
+  ],
+  "victory_final": [
+    {
+      "type": "scene",
+      "image": "cine_f03_alma_tierra",
+      "flash": "gold",
+      "time": 6.0,
+      "text": "Cayó la última cadena. El alma del Inca, libre, se hundió en la tierra. Dicen que allí abajo su cuerpo vuelve a crecer.",
+      "respaldo": "cine_n10_despertar"
+    },
+    {
+      "type": "scene",
+      "image": "cine_f04_cumbre",
+      "time": 5.5,
+      "text": "Inkarry subió a la cumbre a mirar el mar. Y vio llegar más barcos.",
+      "respaldo": "cine_n02_barcos"
+    },
+    {
+      "type": "scene",
+      "image": "cine_f05_fraile_caido",
+      "pan": [
+        0.0,
+        0.5,
+        1.0,
+        0.5
+      ],
+      "time": 6.0,
+      "text": "El Fraile había caído. Pero aquello no era el final de la conquista… era su comienzo.",
+      "respaldo": "cine_08_titulo"
+    },
+    {
+      "type": "scene",
+      "image": "cine_guaman_poma",
+      "pan": [
+        0.0,
+        0.5,
+        0.8,
+        0.5
+      ],
+      "time": 6.0,
+      "text": "Lo que vino después lo escribieron otros. Guamán Poma lo dibujó, para que no lo olvidáramos."
+    },
+    {
+      "type": "epigraph",
+      "text": "Kutimusaq.",
+      "author": "volveré"
+    }
   ]
 }

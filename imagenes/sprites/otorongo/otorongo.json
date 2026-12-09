@@ -1,0 +1,58 @@
+{
+ "quieto": {
+  "file": "otorongo_quieto.png",
+  "ax": 59,
+  "ay": 50,
+  "w": 92,
+  "h": 50
+ },
+ "caminar": {
+  "file": "otorongo_caminar.png",
+  "ax": 59,
+  "ay": 52,
+  "w": 89,
+  "h": 52
+ },
+ "preparar": {
+  "file": "otorongo_preparar.png",
+  "ax": 56,
+  "ay": 52,
+  "w": 95,
+  "h": 52
+ },
+ "zarpazo": {
+  "file": "otorongo_zarpazo.png",
+  "ax": 48,
+  "ay": 53,
+  "w": 93,
+  "h": 53
+ },
+ "salto": {
+  "file": "otorongo_salto.png",
+  "ax": 19,
+  "ay": 47,
+  "w": 89,
+  "h": 47
+ },
+ "rugido": {
+  "file": "otorongo_rugido.png",
+  "ax": 46,
+  "ay": 53,
+  "w": 88,
+  "h": 53
+ },
+ "herido": {
+  "file": "otorongo_herido.png",
+  "ax": 50,
+  "ay": 50,
+  "w": 90,
+  "h": 50
+ },
+ "muerte": {
+  "file": "otorongo_muerte.png",
+  "ax": 50,
+  "ay": 35,
+  "w": 96,
+  "h": 35
+ }
+}

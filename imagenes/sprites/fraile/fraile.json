@@ -1,0 +1,51 @@
+{
+ "quieto": {
+  "file": "fraile_quieto.png",
+  "ax": 16,
+  "ay": 80,
+  "w": 55,
+  "h": 80
+ },
+ "onda": {
+  "file": "fraile_onda.png",
+  "ax": 30,
+  "ay": 68,
+  "w": 87,
+  "h": 68
+ },
+ "rayo": {
+  "file": "fraile_rayo.png",
+  "ax": 24,
+  "ay": 63,
+  "w": 100,
+  "h": 63
+ },
+ "invocar": {
+  "file": "fraile_invocar.png",
+  "ax": 26,
+  "ay": 81,
+  "w": 63,
+  "h": 81
+ },
+ "drenar": {
+  "file": "fraile_drenar.png",
+  "ax": 28,
+  "ay": 80,
+  "w": 105,
+  "h": 80
+ },
+ "aturdido": {
+  "file": "fraile_aturdido.png",
+  "ax": 25,
+  "ay": 78,
+  "w": 68,
+  "h": 78
+ },
+ "muerte": {
+  "file": "fraile_muerte.png",
+  "ax": 29,
+  "ay": 56,
+  "w": 82,
+  "h": 56
+ }
+}

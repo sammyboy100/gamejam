@@ -1,0 +1,70 @@
+{
+ "z1_cielo": {
+  "w": 484,
+  "surface": null
+ },
+ "z1_lejos": {
+  "w": 484,
+  "surface": null
+ },
+ "z1_medio": {
+  "w": 484,
+  "surface": null
+ },
+ "z1_cerca": {
+  "w": 484,
+  "surface": null
+ },
+ "z1_suelo": {
+  "w": 484,
+  "surface": 190
+ },
+ "z2_fondo": {
+  "w": 484,
+  "surface": null
+ },
+ "z2_medio": {
+  "w": 484,
+  "surface": null
+ },
+ "z2_cerca": {
+  "w": 484,
+  "surface": null
+ },
+ "z2_suelo": {
+  "w": 484,
+  "surface": 203
+ },
+ "z3_cielo": {
+  "w": 484,
+  "surface": null
+ },
+ "z3_lejos": {
+  "w": 484,
+  "surface": null
+ },
+ "z3_medio": {
+  "w": 484,
+  "surface": null
+ },
+ "z3_cerca": {
+  "w": 484,
+  "surface": null
+ },
+ "z3_suelo": {
+  "w": 484,
+  "surface": 215
+ },
+ "z4_cielo": {
+  "w": 484,
+  "surface": null
+ },
+ "z4_siluetas": {
+  "w": 484,
+  "surface": null
+ },
+ "z4_suelo": {
+  "w": 484,
+  "surface": 190
+ }
+}

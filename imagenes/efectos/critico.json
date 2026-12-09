@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) impacts/crit-hit",
+ "fps": 30,
+ "loop": false,
+ "frames": 28,
+ "size": [
+  216,
+  136
+ ],
+ "pivot": [
+  84,
+  106
+ ],
+ "columns": 5
+}

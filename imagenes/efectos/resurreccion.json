@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) holy/resurreccion",
+ "fps": 30,
+ "loop": false,
+ "frames": 145,
+ "size": [
+  192,
+  160
+ ],
+ "pivot": [
+  96,
+  140
+ ],
+ "columns": 11
+}

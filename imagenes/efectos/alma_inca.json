@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) fire/spirit-flame (dorado, InCARRY): el alma del Inca",
+ "fps": 30,
+ "loop": true,
+ "frames": 90,
+ "size": [
+  44,
+  68
+ ],
+ "pivot": [
+  22,
+  52
+ ],
+ "columns": 12
+}

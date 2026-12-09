@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) transitions/burn-away",
+ "fps": 15,
+ "loop": false,
+ "frames": 46,
+ "size": [
+  320,
+  180
+ ],
+ "pivot": [
+  0,
+  0
+ ],
+ "columns": 6
+}

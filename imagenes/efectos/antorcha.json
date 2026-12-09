@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) fire/torch",
+ "fps": 30,
+ "loop": true,
+ "frames": 60,
+ "size": [
+  72,
+  120
+ ],
+ "pivot": [
+  36,
+  94
+ ],
+ "columns": 10
+}

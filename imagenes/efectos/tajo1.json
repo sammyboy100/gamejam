@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) melee/sword-slash",
+ "fps": 30,
+ "loop": false,
+ "frames": 24,
+ "size": [
+  136,
+  104
+ ],
+ "pivot": [
+  44,
+  92
+ ],
+ "columns": 5
+}

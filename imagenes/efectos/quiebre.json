@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) spawn/shatter-death",
+ "fps": 30,
+ "loop": false,
+ "frames": 100,
+ "size": [
+  172,
+  96
+ ],
+ "pivot": [
+  84,
+  84
+ ],
+ "columns": 8
+}

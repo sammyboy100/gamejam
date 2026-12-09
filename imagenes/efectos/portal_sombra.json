@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) spawn/spawn-portal",
+ "fps": 30,
+ "loop": false,
+ "frames": 115,
+ "size": [
+  208,
+  150
+ ],
+ "pivot": [
+  104,
+  122
+ ],
+ "columns": 10
+}

@@ -1,0 +1,16 @@
+{
+ "origen": "Flow (InCARRY): rayo de luz que se lleva al jefe",
+ "fps": 16.67,
+ "loop": false,
+ "frames": 48,
+ "size": [
+  150,
+  266
+ ],
+ "pivot": [
+  75,
+  237
+ ],
+ "columns": 8,
+ "blend": "add"
+}

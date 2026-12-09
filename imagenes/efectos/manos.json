@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) shadow/grasping-hands",
+ "fps": 30,
+ "loop": false,
+ "frames": 94,
+ "size": [
+  200,
+  116
+ ],
+ "pivot": [
+  100,
+  100
+ ],
+ "columns": 8
+}

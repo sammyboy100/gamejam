@@ -1,0 +1,51 @@
+{
+ "quieto": {
+  "file": "diablo_quieto.png",
+  "ax": 25,
+  "ay": 66,
+  "w": 55,
+  "h": 66
+ },
+ "caminar1": {
+  "file": "diablo_caminar1.png",
+  "ax": 35,
+  "ay": 67,
+  "w": 88,
+  "h": 67
+ },
+ "caminar2": {
+  "file": "diablo_caminar2.png",
+  "ax": 13,
+  "ay": 66,
+  "w": 64,
+  "h": 66
+ },
+ "preparar": {
+  "file": "diablo_preparar.png",
+  "ax": 24,
+  "ay": 66,
+  "w": 76,
+  "h": 66
+ },
+ "atacar": {
+  "file": "diablo_atacar.png",
+  "ax": 49,
+  "ay": 66,
+  "w": 110,
+  "h": 66
+ },
+ "herido": {
+  "file": "diablo_herido.png",
+  "ax": 44,
+  "ay": 59,
+  "w": 60,
+  "h": 59
+ },
+ "muerte": {
+  "file": "diablo_muerte.png",
+  "ax": 35,
+  "ay": 41,
+  "w": 72,
+  "h": 41
+ }
+}

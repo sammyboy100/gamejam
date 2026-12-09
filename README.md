@@ -1,168 +1,160 @@
-# Rumor Vivo · 三人成虎 (Tres personas hacen un tigre)
+# InCARRY · Tres voces hacen un tigre
 
-Videojuego en **PyGame** para la Game Jam. Junta una fábula china de hace más de 2000 años con el
-**Juego de la Vida de Conway**.
+Juego de acción y plataformas 2D en PyGame, oscuro y andino, inspirado en *Blasphemous*.
+Proyecto de Game Jam con el tema **"Tres personas hacen un tigre"** (三人成虎: si tres personas
+repiten que hay un tigre en el mercado, la gente termina creyéndolo). Una partida dura unos 5 minutos.
 
-> *Si una persona dice que hay un tigre en el mercado, nadie le cree. Si lo dicen dos, la gente duda.
-> Si lo dicen tres, todos lo creen.*
->
-> En el Juego de la Vida, una célula **nace cuando tiene exactamente 3 vecinas**. Es la misma regla.
+## Historia
 
-## Cómo jugar
+Desde el mar llegaron barcos al gran Imperio inca. Muchos creyeron que era **Viracocha**, que volvía.
+Los enemigos del Inca les creyeron y pelearon a su lado, pero no podían vencerlo. Entonces apareció el
+**Fraile Negro** y les dio poder a cambio de sus almas. En Cajamarca le arrancaron la cabeza al Inca.
+
+Los enemigos del Inca adoraron a un **dios tigre** nacido de la mentira (三人成虎: tres voces lo repitieron
+hasta volverlo real), y poco a poco incas y españoles se fueron pudriendo por dentro. El Fraile encadenó la
+cabeza en el **Ukhu Pacha**, encerró su alma en una jaula y apresó a los generales **Rumiñahui** y **Quisquis**.
+
+Los **quipucamayoc**, la última resistencia, trajeron entre la vida y la muerte al mito: **Inkarry**.
+Su misión: liberar a los generales, recuperar la cabeza del Inca y devolverle algo de paz al mundo.
+Con tres voces verdaderas nace el tigre verdadero, el **Otorongo Dorado**. Al final el Inca abre los ojos…
+pero Inkarry ve llegar más barcos: no era el final de la conquista, era su comienzo.
+
+Los **quipus** escondidos en los niveles guardan la verdad que nadie quiso oír; un narrador los lee.
+
+## Cómo se juega
+
+| Tecla | Acción |
+|---|---|
+| A / D (o flechas) | Moverse |
+| W / ESPACIO | Saltar (manteniendo = salto alto) |
+| S | Agacharse (los disparos de arcabuz pasan por encima) |
+| J / Z | Latigazo de quipu (combo de 3: el tercero pega doble). Desde 3 golpes seguidos aparece el contador |
+| K / X / SHIFT | Esquivar (invulnerable mientras dura) |
+| K y enseguida J | **Embestida**: sales disparado con el látigo por delante (golpe fuerte) |
+| S + J en el aire | **Golpe de cóndor**: caes en picada y la onda golpea a todos alrededor |
+| O / V (mantener) | Cubrirse: bloquea de frente y gasta aguante. Justo a tiempo es un **parry** que aturde |
+| Q | Cruzar entre el Kay Pacha (los vivos) y el Ukhu Pacha (los muertos) |
+| U | Llamar a Rumiñahui: lluvia de piedras con honda |
+| I | Llamar a Quisquis: golpe de maza que rompe escudos y aturde |
+| L / C | Golpe de Inti; con las 3 voces y la Kallpa llena, el **Rugido del Otorongo Dorado** |
+| H | Mascar coca: recupera vida (te deja expuesto un momento) |
+| E / F | Purificar una huaca vencida · ejecutar a un enemigo aturdido (**penitencia**) · anudar un tambo |
+| ESC / P | Pausa |
+| F11 | Pantalla completa |
+| ENTER | Avanzar texto (ESC salta la cinemática) |
+
+## Reglas y mecánicas
+
+- **Vida y Kallpa.** Tienes 100 de vida. La **Kallpa** (energía, 0–100) se gana peleando y se gasta en
+  el Golpe de Inti, en el Rugido y en el Ukhu Pacha.
+- **Dos mundos.** Con Q pasas al Ukhu Pacha: todo se ve dorado y negro, aparecen plataformas y quipus
+  ocultos, las empalizadas españolas desaparecen y las balas de los vivos no te alcanzan. Pero gasta
+  Kallpa cada segundo; si se acaba, el mundo te expulsa y te cuesta vida.
+- **Fuego amigo.** Los golpes de Rumiñahui y Quisquis caen donde marca un círculo dorado, y también te
+  dañan si estás dentro (salvo en el Ukhu Pacha o esquivando). Si terminas un nivel sin herirte con tus
+  aliados, hay **armonía**: empiezas el siguiente con la Kallpa llena.
+- **Tres voces.** Empiezas con 1/3. Cada general que liberas suma una voz. Con 3/3 se desbloquea el
+  Rugido del Otorongo Dorado, lo único que rompe las cadenas del Fraile Negro.
+- **Huacas.** Al vencer una huaca queda de rodillas y tú decides: **destruirla (J)** o **purificarla (E)**,
+  que cuesta Kallpa (destruirla devuelve vida).
+- **Quipus de memoria.** Cuerdas anudadas escondidas en cada nivel (algunas solo en el Ukhu Pacha) que
+  cuentan lo que pasó de verdad.
+- **Tambos.** Postas incas: con E anudas tu progreso (si caes, vuelves ahí) y recuperas vida y Kallpa.
+- **Coca.** La chuspa guarda hasta 3 cargas; algunos enemigos sueltan un kintu que devuelve una.
+- **Victoria:** romper las tres cadenas y vencer al Fraile Negro en el Ukhu Pacha.
+- **Derrota:** perder todas tus vidas (según la dificultad). Puedes **reintentar el nivel** donde caíste.
+
+## Niveles
+
+| # | Zona | Misión | Jefe |
+|---|---|---|---|
+| 1 | **Qhapaq Ñan**, el camino de los apus | Liberar al general Rumiñahui | El Anda del Santo |
+| 2 | **Templo del Sol**, profanado | Liberar al general Quisquis | El Otorongo de Hierro |
+| 3 | **Cajamarca**, donde adoran al dios tigre | Callar las tres bocas del dios tigre | El Falso Viracocha |
+| 4 | **El último atardecer**, la boca del Ukhu Pacha (todo en silueta) | Llegar a la cueva | — (penitentes) |
+| 5 | **Ukhu Pacha**, donde el Fraile guarda al Inca | Romper las cadenas y liberar el alma del Inca | El Fraile Negro |
+
+## Enemigos
+
+Los soldados españoles tienen IA con estados: patrullan, te ven (**!**), te persiguen, esperan su turno,
+preparan el golpe, atacan y se recuperan; si te pierden te buscan (**?**) y, heridos, retroceden y piden ayuda.
+Un **director de ataques** deja que solo 2 peleen cuerpo a cuerpo y 1 dispare a la vez.
+
+- **Alabardero:** alabarda larga, te empuja y a veces salta hacia atrás.
+- **Arcabucero:** dispara a la altura del pecho desde lejos (agáchate).
+- **Rodelero:** bloquea de frente con su rodela; la maza de Quisquis la rompe.
+- **Huaca enferma**, **chasqui poseído** y los jefes de cada zona.
+
+## Dificultad
+
+| Dificultad | Vidas | Notas |
+|---|---|---|
+| Aprendiz del quipu | 6 | Golpes a la mitad, enemigos más débiles |
+| **Guerrero del camino** | 3 | La experiencia pensada (por defecto) |
+| Garra de otorongo | 2 | Enemigos más duros, hasta 3 atacan juntos |
+| Leyenda de Inkarrí | 1 | Cada golpe pesa el doble |
+
+## Cómo ejecutarlo
+
+Doble clic en `JUGAR_INCARRY.bat`, o desde esta carpeta:
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 python main.py
 ```
 
-### Reglas del pueblo
-Cada casilla es una persona. Cuando alguien cree un rumor, se pone de pie.
+Pruebas (incluye un bot que termina cada zona):
 
-| Regla | Qué pasa |
-|---|---|
-| **Nace** | Si exactamente 3 vecinos creen el rumor, tú también lo crees (三人成虎). |
-| **Sigue** | Con 2 o 3 vecinos creyentes sigues creyendo. |
-| **Olvida** | Con menos de 2 (nadie te lo repite) o más de 3 (suena falso) lo olvidas. |
-| **Mayoría** | El que nace cree el rumor de la mayoría de sus 3 vecinos. Si son 3 rumores distintos nace la **duda** (gris). |
-
-### Lo que se siente al jugar
-- **El pueblo susurra:** cuando alguien empieza a creer aparece un globo ("¿Oíste…?", "¡Un tigre!"); los
-  chismes de la chismosa dicen "¡Ladrón!", la verdad del acto 5 dice "¡Es mentira!" y quien olvida dice "Bah, mentira".
-- **El tigre crece mientras juegas:** bajo el pueblo hay un 虎 de tinta que se vuelve más sólido cuanta más
-  gente cree. En el acto 4 es el tigre negro de la chismosa. Al ganar, se convierte en el tigre de bloques.
-- **El oído del rey:** sobre el palacio, tres burbujas 一 二 三 se llenan con cada llegada.
-- **Música que reacciona:** cada acto tiene su tema sintetizado por código, con 3 capas. La melodía sube con
-  los creyentes y los tambores con el peligro.
-
-| Tema | Instrumento principal | Carácter |
-|---|---|---|
-| Acto 1 · Una voz | guzheng | tranquilo |
-| Acto 2 · El viaje | flauta dizi | camina |
-| Acto 3 · Tres voces | tres guzheng en canon | se suman voces |
-| Acto 4 · La fábrica de chismes | guzheng + tambores taiko | amenaza |
-| Acto 5 · El regreso | dizi + taiko | todo junto |
-| Versus | dizi + taiko rápido | competencia |
-
-### Tutorial (recomendado antes de jugar)
-6 pasos guiados donde tocas solo las casillas marcadas y ves cada regla en acción. El tiempo se ve pasar: un
-cartel cuenta las generaciones, las nubes aceleran y un globo señala el resultado antes de seguir: tres voces hacen un
-creyente, una voz sola se olvida, demasiadas voces suenan falso, el bloque que nunca muere, el planeador
-que viaja y el desmentido (真) que frena un chisme.
-
-### Dificultades (se eligen en el menú con ← →)
-| | Fácil 易 | Medio 中 | Difícil 难 | Leyenda 神 |
-|---|---|---|---|---|
-| Reloj (5 actos) | 5:00 | 5:00 | 5:00 | 3:30 |
-| Vista previa de la siguiente generación | Sí | Sí | No | No |
-| Pistas | Gratis | −5 s | −10 s | No hay |
-| Extras | +1 desmentido, +3 susurros | — | — | — |
-| Margen de generaciones (actos 2, 3 y 5) | ×1.5 | ×1.25 | ×1 | ×1 |
-| Velocidad de la simulación | ×0.75 | ×0.9 | ×1 | ×1.2 |
-| La chismosa del acto 5 dispara cada | 20 gen. | 16 gen. | 16 gen. | 14 gen. |
-
-Las pruebas automáticas comprueban que los 5 actos se pueden ganar en las 4 dificultades.
-
-### Modo Historia (1 jugador, 5 actos, máximo 5 minutos)
-Eres aprendiz del ministro Pang Cong en el reino de Wei.
-
-**Cómo se juega:** eliges una **carta** (teclas 1-4) y haces clic en la zona roja:
-Persona (人), Bloque (口), Planeador (行) o Desmentido (真). Al pasar el mouse con un planeador aparece su
-**guía**, que simula el recorrido real y dice *¡Llega al palacio!*, *Se deshace aquí* o *Se pierde*.
-Clic derecho quita una figura; `Z` deshace. En Leyenda no hay cartas: dibujas persona por persona.
-
-**Decisiones en vivo:** en los actos 3, 4 y 5 tienes **energía** (●●○) que se recarga con las generaciones.
-Con la simulación corriendo puedes lanzar más figuras o poner desmentidos. En el acto 4 cada desmentido
-dura 60 generaciones (su anillo se va vaciando): es una defensa en tiempo real contra la chismosa.
-
-**Si pierdes, aprendes:** el juego marca en el pueblo *dónde* se rompió tu rumor y *por qué*
-("Chocó con las casas vacías", "Por aquí entró el chisme") y puedes **retroceder 20 generaciones** para verlo.
-Cuando no pasa nada nuevo, la simulación acelera sola (hasta ×2.5).
-
-| Acto | Objetivo | Condición de victoria | Derrota |
-|---|---|---|---|
-| 1 · Una voz | Sembrar un rumor que no muera | Sigue vivo 12 generaciones | El rumor se extingue |
-| 2 · El viaje | Llevar el rumor al palacio (王宫) | Un creyente entra al palacio | Se apaga o se acaba el tiempo |
-| 3 · Tres voces | El rey solo cree con 3 voces separadas | 3 llegadas separadas | No llegan 3 a tiempo |
-| 4 · La fábrica de chismes | Defensa en vivo: reponer desmentidos que se gastan | Aguantar 180 generaciones | El chisme llega a tu casa (家) |
-| 5 · El regreso | Llevar la verdad 3 veces antes que un chisme | 3 llegadas tuyas | Un solo chisme toca el palacio |
-
-Al terminar: epílogo con lo que pasó en la historia real y una tabla de resultados (tiempo, intentos,
-pistas y estrellas). El reloj de 5:00 se detiene mientras lees.
-
-**Controles:** `1-4` elegir carta · clic colocar · clic derecho quitar · `Z` deshacer · `Espacio` soltar/pausar ·
-`B` retroceder una generación · `E` editar · `C` borrar todo · `F` rápido · `H` pista · `M` sonido · `Esc` menú.
-
-### Modo Versus · El Mercado (2 a 4 jugadores, humanos o CPU)
-Cada jugador es un rumor de color y lanza figuras desde su esquina. **El primero que llega 3 veces al rey (王) gana.**
-Planeador = 1 de energía (diagonal, lento). Nave = 2 de energía (recta, rápida). La guía de puntos brilla si la figura va a llegar.
-
-| Jugador | Mover | Lanzar | Cambiar figura |
-|---|---|---|---|
-| Rojo | W A S D o mouse | Q o clic izq. | E o clic der. |
-| Azul | Flechas | Enter | Shift derecho |
-| Verde | I J K L | U | O |
-| Dorado | T F G H (o numérico 8 4 5 6) | R (o 0) | Y (o +) |
-
-## Estructura del código
-
-Sigue la misma organización que *Galaga Revenge of Bombs*: un `main.py` que crea el `ScreenManager`,
-pantallas con su propio `loop()`, managers/spawners que guardan objetos con `update()` y `draw(screen)`,
-herencia entre clases y una clase por archivo.
-
-```
-main.py               -> crea la ventana y el ScreenManager
-screenManager.py      -> pasa de una pantalla a otra
-screenBase.py         -> ciclo loop() común (eventos, update, draw)
-  screenMain.py       -> menú principal con fondo vivo y selector de dificultad
-  screenLoading.py    -> pantalla de carga con mensajes que rotan
-  screenTutorial.py   -> tutorial interactivo (lógica en tutorial.py, pasos en data/tutorial.json)
-  screenStory.py      -> fábula (inicio) y epílogo
-  screenGame.py       -> modo historia
-  screenVersus.py     -> modo versus
-  screenResult.py     -> tabla de resultados
-board.py              -> motor de Conway con numpy y varios colores (B3/S23 + mayoría/duda)
-act.py                -> reglas de cada acto (sin dibujo, se prueba solo): cartas, energía, guía, por qué se perdió
-card.py               -> las cartas de figuras (Persona, Bloque, Planeador, Desmentido)
-difficulty.py         -> Fácil / Medio / Difícil / Leyenda
-lifeLoader.py         -> fondo animado del Juego de la Vida (versión PyGame del componente GameOfLifeLoader)
-level.py / levelManager.py -> actos cargados desde data/levels.json
-pattern.py            -> clase base de figuras
-  patternGlider.py    -> planeador
-  patternShip.py      -> nave ligera
-  patternGun.py       -> cañón de Gosper (la fábrica de chismes)
-rumorSpawner.py       -> la chismosa del acto 5 (como enemySpawner)
-arrivalDetector.py    -> detecta llegadas al palacio (como collisionDetector)
-hintManager.py        -> pistas progresivas
-player.py / playerCpu.py -> jugadores del versus (playerCpu hereda de player)
-building.py           -> base de elementos fijos
-  palace.py, home.py, emptyHouse.py, truthStone.py, chismosa.py
-villager.py           -> dibuja a la gente en 2.5D (de pie / sentada)
-clouds.py             -> nubes con sombra que aceleran cuando pasa el tiempo
-whispers.py           -> los susurros del pueblo (globos con frases)
-tigerShadow.py        -> la sombra del tigre que crece con los creyentes
-musicSynth.py         -> instrumentos sintetizados: guzheng, dizi, erhu, taiko
-musicManager.py       -> música adaptativa: 3 capas por tema, volumen según el juego
-timeDial.py           -> reloj de sol: cada generación es un día
-tiger.py              -> final: el 虎 hecho de bloques
-background.py, status.py, score.py, panel.py, button.py, overlay.py, fonts.py
-soundManager.py       -> efectos sintetizados con numpy + música en music/
-data/levels.json      -> los 5 actos (objetivos, zonas, pistas)
-data/story.json       -> textos de la fábula y el epílogo
-data/tutorial.json    -> los 6 pasos del tutorial
-tests/                -> pruebas: reglas, actos, dificultades y tutorial (helpers.py juega como una persona)
-```
-
-### Pruebas
 ```bash
-python -m unittest discover -s tests -v
+python -m pytest tests
 ```
-Comprueban las reglas (bloque estable, parpadeador, planeador, nave, mayoría y duda), que **cada acto
-se puede ganar en cada dificultad** con la solución de su última pista, que sin hacer nada se pierde y
-que cada paso del tutorial se completa.
+
+La partida se guarda en `save.json` (menú → **Continuar**). Las opciones (volumen, pantalla completa)
+se guardan en `settings.json`. `PUBLICAR_WEB.bat` genera la versión web con pygbag y la sube.
+
+## Estructura del código (como las librerías del profesor)
+
+Sigue la misma organización que los proyectos del curso (*Galaga: Revenge of Bombs*):
+**una clase por archivo**, con nombre en camelCase, y `main.py` llama a `ScreenManager(screen).playGame()`.
+Para entenderlo mejor, los archivos están agrupados en carpetas por tema. `carpetas.py` las agrega al
+camino de Python, así que se importan igual que siempre (`from soldier import Soldier`).
+
+```
+gamejam/
+├── main.py            abre la ventana y llama a ScreenManager(screen).playGame()
+├── carpetas.py        dice a Python dónde están las carpetas de código
+├── nucleo/            config, gameState, settings, savegame, difficulty, spriteSheet
+├── pantallas/         screenBase (loop) → screenManager, screenTitle, screenCinematic, screenGame,
+│                      screenResult, screenOptions, screenCredits (+ stillCamera, noKeys)
+├── personajes/        player (Inkarry), allies + strike (Rumiñahui y Quisquis), ejecucion, coca
+├── enemigos/          enemy → soldier → alabardero, arcabucero, rodelero · huaca, huacaFx, chasqui
+│                      enemySpawner, attackDirector, bullet, bulletManager
+├── jefes/             andaDelSanto, otorongo, falsoViracocha, fraileNegro, inquisidor
+├── escenario/         world (una zona), spiritWorld (dos mundos), fondos, plataformas, puertas,
+│                      empalizadas, quipus, tambos, cámara, colisiones, partículas
+├── interfaz/          hud, overlay, menuList, fonts, whisperText, cronica
+├── sonido/            soundManager, musicSynth, musicTrack, adaptiveMusic, musicLibrary
+├── efectos/           effectSheet, pixelEffect, effectManager (efectos de pixel art: parry, Inti, almas…)
+├── data/              zones.json, story.json, credits.json (niveles y guion, sin tocar código)
+├── imagenes/
+│   ├── sprites/       una carpeta por personaje: inkarry/, fraile/, huaca/, rumi/, quisquis/,
+│   │                  alabardero/, arcabucero/, rodelero/, anda/, otorongo/… + efectos/ y objetos/
+│   ├── fondos/  cine/  puertas/  plataformas/  ui/  tigre/  cronica/
+├── music/  fonts/
+└── tests/             pruebas y un bot que juega cada zona
+```
+
+Herencia principal: `ScreenBase` → todas las pantallas · `Enemy` → `Soldier` → `Alabardero`,
+`Arcabucero`, `Rodelero` → `AndaDelSanto` (el minijefe es un rodelero gigante); también `Huaca`, `Chasqui`, `Otorongo`, `FalsoViracocha`, `FraileNegro`.
+
+`importar_sprites.py` pasa al juego los sprites generados en Flow y los guarda en `imagenes/sprites/<personaje>/`.
 
 ## Créditos
-- Fábula 三人成虎: *Zhan Guo Ce* (Estrategias de los Reinos Combatientes).
-- Juego de la Vida: John H. Conway (1970). Cañón de planeadores: Bill Gosper.
-- Fuente Ma Shan Zheng (licencia SIL OFL, ver `fonts/OFL.txt`).
-- Fondo animado inspirado en el componente *GameOfLifeLoader* (React), portado a PyGame.
-- Música y efectos generados por código.
+
+- Láminas de Felipe Guamán Poma de Ayala, *El primer nueva corónica y buen gobierno* (1615),
+  Biblioteca Real de Dinamarca, GKS 2232 4º. Dominio público.
+- Efectos visuales (`imagenes/efectos/`): [pixelfx](https://github.com/patch-gg/pixelfx) de Patch y Hugo Duprez,
+  licencia MIT, exportados con la paleta de InCARRY.
+- Fuentes: Pirata One y Pixelify Sans (SIL Open Font License, ver `fonts/`).
+- Nota histórica: el mito de Inkarrí se recoge en comunidades andinas desde el siglo XX; el juego
+  lo reinterpreta libremente.

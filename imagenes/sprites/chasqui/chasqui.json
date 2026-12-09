@@ -1,0 +1,44 @@
+{
+ "quieto": {
+  "file": "chasqui_quieto.png",
+  "ax": 13,
+  "ay": 50,
+  "w": 31,
+  "h": 50
+ },
+ "correr": {
+  "file": "chasqui_correr.png",
+  "ax": 23,
+  "ay": 47,
+  "w": 43,
+  "h": 47
+ },
+ "preparar": {
+  "file": "chasqui_preparar.png",
+  "ax": 14,
+  "ay": 42,
+  "w": 33,
+  "h": 42
+ },
+ "atacar": {
+  "file": "chasqui_atacar.png",
+  "ax": 38,
+  "ay": 45,
+  "w": 68,
+  "h": 45
+ },
+ "herido": {
+  "file": "chasqui_herido.png",
+  "ax": 18,
+  "ay": 51,
+  "w": 48,
+  "h": 51
+ },
+ "muerte": {
+  "file": "chasqui_muerte.png",
+  "ax": 24,
+  "ay": 30,
+  "w": 57,
+  "h": 30
+ }
+}

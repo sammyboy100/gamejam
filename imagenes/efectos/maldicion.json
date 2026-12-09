@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) shadow/maldicion",
+ "fps": 30,
+ "loop": false,
+ "frames": 103,
+ "size": [
+  112,
+  124
+ ],
+ "pivot": [
+  56,
+  108
+ ],
+ "columns": 11
+}

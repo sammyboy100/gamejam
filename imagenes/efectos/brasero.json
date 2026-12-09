@@ -1,0 +1,15 @@
+{
+ "origen": "pixelfx (MIT) fire/brazier",
+ "fps": 30,
+ "loop": true,
+ "frames": 90,
+ "size": [
+  112,
+  148
+ ],
+ "pivot": [
+  56,
+  136
+ ],
+ "columns": 11
+}

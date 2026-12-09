@@ -1,0 +1,23 @@
+{
+ "quieto": {
+  "file": "quisquis_quieto.png",
+  "ax": 13,
+  "ay": 62,
+  "w": 51,
+  "h": 62
+ },
+ "preparar": {
+  "file": "quisquis_preparar.png",
+  "ax": 17,
+  "ay": 61,
+  "w": 45,
+  "h": 61
+ },
+ "atacar": {
+  "file": "quisquis_atacar.png",
+  "ax": 17,
+  "ay": 50,
+  "w": 65,
+  "h": 50
+ }
+}
