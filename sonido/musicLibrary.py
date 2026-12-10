@@ -4,7 +4,9 @@ import sys
 import pygame
 from config import MUSIC_DIR
 from musicSynth import track, SYNTH
-from musicTrack import MusicTrack, StreamTrack
+from musicTrack import MusicTrack
+
+WEB = sys.platform == 'emscripten'
 from adaptiveMusic import AdaptiveMusic
 
 
@@ -33,9 +35,6 @@ class MusicLibrary:
             if key in self.cache:
                 return self.cache[key]
             sound = None
-            if key in self.files and sys.platform == 'emscripten':     # en la web: se lee de a poco
-                self.cache[key] = StreamTrack(self.files[key])
-                return self.cache[key]
             if key in self.files:
                 try:
                     sound = pygame.mixer.Sound(self.files[key])
@@ -50,11 +49,22 @@ class MusicLibrary:
 
     def adaptive(self, calm, fight, calm_fallback='ambient', fight_fallback='battle'):
         c = self.get(calm, calm_fallback)
-        f = self.get(fight, fight_fallback) if fight else None
+        # en el navegador solo la versión calma: cargar la de pelea congelaba el juego un par de segundos
+        f = self.get(fight, fight_fallback) if fight and not WEB else None
         return AdaptiveMusic(c, f) if c else None
 
+    # pistas que se cargan en la pantalla de carga de la versión web (cada una tarda un par de segundos allí)
+    WEB_PRELOAD = ('menu', 'zona1_calma', 'zona2_calma', 'jefe_f1', 'jefe_f2', 'general')
+
+    def preload_jobs(self):
+        if not WEB or not self.ok:
+            return []
+        return [lambda n=name: self.get(n) for name in self.WEB_PRELOAD if name in self.files]
+
     def release(self, keep=()):
-        """Libera de la memoria las pistas que ya no suenan."""
+        """Libera de la memoria las pistas que ya no suenan (en la web se guardan: recargarlas traba el juego)."""
+        if WEB:
+            return
         for name in list(self.cache):
             t = self.cache[name]
             if name not in keep and (t.channel is None or not t.channel.get_busy()):

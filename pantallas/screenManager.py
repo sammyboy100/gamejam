@@ -12,6 +12,8 @@ from screenCinematic import ScreenCinematic
 from screenGame import ScreenGame
 from screenResult import ScreenResult
 from screenOptions import ScreenOptions
+from screenRanking import ScreenRanking
+from screenVersus import ScreenVersus
 from screenCredits import ScreenCredits
 from settings import Settings
 
@@ -24,11 +26,6 @@ class ScreenManager:
         self.music = MusicLibrary(self.sounds)
         self.settings = Settings()
         self.sounds.set_volumes(self.settings['music'], self.settings['sfx'])
-        # Todo lo que se dibuja se carga ahora, una vez: si se carga en plena pelea, la versión web se traba.
-        from spriteSheet import SpriteSheet
-        from effectSheet import EffectSheet
-        SpriteSheet.warm_all()
-        EffectSheet.warm_all()
         with open(os.path.join(DATA_DIR, 'story.json'), encoding='utf-8') as f:
             self.story = json.load(f)
         self.title = ScreenTitle(window, self.state, self.sounds, self.music, self.settings)
@@ -37,6 +34,8 @@ class ScreenManager:
         self.result = ScreenResult(window, self.state, self.sounds, self.music)
         self.options = ScreenOptions(window, self.state, self.sounds, self.music, self.settings)
         self.credits = ScreenCredits(window, self.state, self.sounds, self.music)
+        self.ranking = ScreenRanking(window, self.state, self.sounds, self.music)
+        self.versus = ScreenVersus(window, self.state, self.sounds, self.music)
 
     def route(self, name):
         """Convierte un nombre de destino en (pantalla, preparación)."""
@@ -48,6 +47,15 @@ class ScreenManager:
             return self.game
         if name == 'options':
             return self.options
+        if name == 'versus':
+            self.versus.enter()
+            return self.versus
+        if name == 'ranking':
+            self.ranking.enter_view()
+            return self.ranking
+        if name == 'name_entry':
+            self.ranking.enter_entry()
+            return self.ranking
         if name == 'credits':
             self.credits.enter()
             return self.credits
@@ -102,10 +110,38 @@ class ScreenManager:
             return self.result
         raise ValueError(name)
 
+    async def _preload(self):
+        """Carga una vez todos los dibujos y efectos, de a poco y con una barra: si se cargan en plena pelea
+        la versión web se traba, y si se cargan todos de golpe la pantalla queda negra un buen rato."""
+        import asyncio
+        import pygame
+        import fonts
+        from spriteSheet import SpriteSheet
+        from effectSheet import EffectSheet
+        from config import LOW_W, LOW_H, BONE, OCHRE, GOLD
+        jobs = SpriteSheet.warm_jobs() + EffectSheet.warm_jobs() + self.music.preload_jobs()
+        low = self.title.low
+        for i, job in enumerate(jobs):
+            job()
+            if i % 3 == 0 or i == len(jobs) - 1:
+                for event in pygame.event.get():
+                    if event.type == pygame.QUIT:
+                        return
+                low.fill((10, 7, 9))
+                fonts.text(low, 'InCarry', GOLD, 30, (LOW_W // 2, LOW_H // 2 - 30), 'center')
+                fonts.text(low, 'despertando a Inkarry...', BONE, 12, (LOW_W // 2, LOW_H // 2 + 2), 'center')
+                w = 180
+                x0 = (LOW_W - w) // 2
+                pygame.draw.rect(low, (40, 30, 28), (x0, LOW_H // 2 + 16, w, 4))
+                pygame.draw.rect(low, OCHRE, (x0, LOW_H // 2 + 16, int(w * (i + 1) / len(jobs)), 4))
+                self.title.present()
+                await asyncio.sleep(0)
+
     async def playGame(self):
         if self.settings['fullscreen'] and sys.platform != 'emscripten':
             from screenBase import toggle_fullscreen
             toggle_fullscreen()
+        await self._preload()
         screen = self.route('title')
         while screen:
             nxt = await screen.loop()

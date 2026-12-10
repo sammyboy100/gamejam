@@ -86,6 +86,14 @@ class TestScreenFlow(unittest.TestCase):
             self.frames(g, 20)
             self.assertEqual(self.sm.state.zone, i)
 
+    def test_versus_and_ranking_open(self):
+        v = self.sm.route('versus')
+        self.frames(v, 10)
+        self.assertEqual(v.phase, 'select')
+        r = self.sm.route('ranking')
+        self.frames(r, 10)
+        self.assertEqual(r.mode, 'view')
+
     def test_zone_4_cinematic_exists(self):
         self.assertIn('zone_4', self.sm.story)          # la cueva antes del Fraile
 

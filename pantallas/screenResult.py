@@ -34,7 +34,7 @@ class ScreenResult(ScreenBase):
             elif event.key == pygame.K_ESCAPE:
                 self.go('title')
         elif event.key in (pygame.K_RETURN, pygame.K_SPACE, pygame.K_ESCAPE, pygame.K_j):
-            self.go('credits')
+            self.go('name_entry')             # tu nombre para el ranking, y después los créditos
 
     def update(self, dt):
         self.t += dt

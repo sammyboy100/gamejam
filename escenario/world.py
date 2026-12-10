@@ -473,15 +473,16 @@ class World:
             return
         if kind == 'maza' and isinstance(e, Soldier):
             e.shield_broken = 3.0                       # la maza rompe la guardia del rodelero
-        if kind == 'piedra' and e.state == 'aim':
+        soldier = isinstance(e, Soldier)              # los jefes no tienen esos estados: se quedarían trabados
+        if kind == 'piedra' and soldier and e.state == 'aim':
             e.set_state('recover', 1.0)                 # la piedra interrumpe el disparo
         r = e.rect()
         self.particles.burst(r.centerx, r.centery, GOLD, 10, 120)
         if e.hurt(damage, direction):
             self._leave_corpse(e)
             self.kills += 1
-        elif kind == 'maza' and e.alive and hasattr(e, 'set_state') and not isinstance(e, Huaca):
-            e.set_state('hurt', 1.5)                    # aturdido
+        elif kind == 'maza' and e.alive and soldier:
+            e.set_state('hurt', 1.5)                    # aturdido (solo soldados)
 
     def _hit_enemy(self, e):
         p = self.player

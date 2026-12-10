@@ -13,7 +13,8 @@ from config import LOW_W, LOW_H, BONE, OCHRE, CARMINE, GOLD, INK, IMG_DIR
 ITEMS = [('continue', 'Continuar', False),
          ('start', 'Nueva historia', True),
          ('tutorial', 'Tutorial', True),
-         ('multi', 'Multijugador', False),
+         ('versus', 'Versus (próximamente)', False),
+         ('ranking', 'Ranking', True),
          ('options', 'Opciones', True),
          ('credits', 'Créditos', True),
          ('quit', 'Salir', True)]
@@ -25,7 +26,7 @@ class ScreenTitle(ScreenBase):
         self.music = music
         self.settings = settings
         self.picking = False          # eligiendo dificultad para una historia nueva
-        self.menu = MenuList(ITEMS, 52, 134, gap=17, size=16)
+        self.menu = MenuList(ITEMS, 52, 128, gap=16, size=16)
         self.t = 0.0
         self.toast = 0.0
         self.art = None
@@ -67,7 +68,7 @@ class ScreenTitle(ScreenBase):
             key, _, enabled = self.menu.current()
             if not enabled:
                 self.toast_msg = ('Aún no hay una partida guardada.' if key == 'continue'
-                                  else 'El multijugador llegará en una próxima versión.')
+                                  else 'El versus de 2 jugadores llegará en una próxima versión.')
                 self.toast = 2.2
                 self.sounds.play('parry')
                 return
@@ -155,7 +156,7 @@ class ScreenTitle(ScreenBase):
         pygame.draw.line(surface, OCHRE, (44, 115), (170, 115), 1)
         for x in (90, 106, 122):
             pygame.draw.polygon(surface, OCHRE, [(x, 112), (x + 3, 115), (x, 118), (x - 3, 115)])
-        self.menu.draw(surface, self.t, {'multi': 'Multijugador (pronto)', 'continue': getattr(self, 'continue_label', 'Continuar')})
+        self.menu.draw(surface, self.t, {'continue': getattr(self, 'continue_label', 'Continuar')})
         if self.toast > 0:
             msg = getattr(self, 'toast_msg', 'El multijugador llegará en una próxima versión.')
             w, h = fonts.measure(msg, 12)

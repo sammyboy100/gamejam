@@ -20,6 +20,11 @@ class EffectSheet:
         return cls._cache[name]
 
     @classmethod
+    def warm_jobs(cls):
+        return [lambda n=f[:-5]: cls.get(n) for f in sorted(os.listdir(EFFECT_DIR))
+                if f.endswith('.json') and f[:-5] not in UNUSED]
+
+    @classmethod
     def warm_all(cls):
         """Carga todos los efectos al empezar: si se cargan en el primer golpe, la versión web se traba."""
         for f in os.listdir(EFFECT_DIR):

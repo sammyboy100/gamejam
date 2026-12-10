@@ -38,15 +38,28 @@ class SpriteSheet:
                 pass
 
     @staticmethod
-    def warm_all():
-        for folder in os.listdir(SPRITE_DIR):
+    def warm_jobs():
+        """Una tarea por personaje, para cargarlos de a uno mostrando el progreso."""
+        jobs = []
+        for folder in sorted(os.listdir(SPRITE_DIR)):
             path = os.path.join(SPRITE_DIR, folder)
             if os.path.isdir(path):
-                for f in os.listdir(path):
+                for f in sorted(os.listdir(path)):
                     if f.endswith('.json'):
-                        sheet = SpriteSheet(f[:-5])
-                        if sheet.meta and all(isinstance(v, dict) and 'file' in v for v in sheet.meta.values()):
-                            sheet.warm()
+                        jobs.append(lambda n=f[:-5]: SpriteSheet._warm_one(n))
+        return jobs
+
+    @staticmethod
+    def _warm_one(name):
+        sheet = SpriteSheet(name)
+        if sheet.meta and all(isinstance(v, dict) and 'file' in v for v in sheet.meta.values()):
+            sheet.warm()
+
+    @staticmethod
+    def warm_all():
+        for job in SpriteSheet.warm_jobs():
+            job()
+
 
     def available(self):
         return bool(self.meta)

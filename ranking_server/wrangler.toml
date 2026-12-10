@@ -1,0 +1,8 @@
+name = "incarry-ranking"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[[kv_namespaces]]
+binding = "RANKING"
+id = "716f23b124f64622850fac7c676b93e1"

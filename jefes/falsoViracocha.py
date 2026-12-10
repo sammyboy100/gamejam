@@ -173,6 +173,8 @@ class FalsoViracocha(Enemy):
             self.y += (HIGH_Y - self.y) * min(1, dt * 3)
             if self.timer <= 0:
                 self.set_state('hover', 1.2)
+        elif s != 'intro' and self.timer <= 0:           # cualquier otro estado (p. ej. un aturdido): vuelve a flotar
+            self.set_state('rise', 0.8)
         self.x = max(40, min(world.width - 40, self.x))
 
     def attack_box(self):
