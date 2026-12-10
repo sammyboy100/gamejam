@@ -32,8 +32,8 @@ Desde el mar llegaron barcos al gran Imperio inca. Muchos creyeron que era **Vir
 Los enemigos del Inca les creyeron y pelearon a su lado, pero no podían vencerlo. Entonces apareció el
 **Fraile Negro** y les dio poder a cambio de sus almas. En Cajamarca le arrancaron la cabeza al Inca.
 
-Los enemigos del Inca adoraron a un **dios tigre** nacido de la mentira (三人成虎: tres voces lo repitieron
-hasta volverlo real), y poco a poco incas y españoles se fueron pudriendo por dentro. El Fraile encadenó la
+Tres voces repitieron el rumor hasta volverlo real (三人成虎) y nació un **dios tigre**. El rumor envenenó a chasquis
+y huacas: unos lo siguieron por fe, otros por oro, y todos se fueron pudriendo por dentro. El Fraile encadenó la
 cabeza en el **Ukhu Pacha**, encerró su alma en una jaula y apresó a los generales **Rumiñahui** y **Quisquis**.
 
 Los **quipucamayoc**, la última resistencia, trajeron entre la vida y la muerte al mito: **Inkarry**.
@@ -153,7 +153,7 @@ se guardan en `settings.json`.
 
 ## Estructura del código (como las librerías del profesor)
 
-Sigue la misma organización que los proyectos del curso (*Galaga: Revenge of Bombs*):
+Sigue la organización de los proyectos del curso:
 **una clase por archivo**, con nombre en camelCase, y `main.py` llama a `ScreenManager(screen).playGame()`.
 Para entenderlo mejor, los archivos están agrupados en carpetas por tema. `carpetas.py` las agrega al
 camino de Python, así que se importan igual que siempre (`from soldier import Soldier`).
@@ -201,5 +201,7 @@ Herencia principal: `ScreenBase` → todas las pantallas · `Enemy` → `Soldier
 - Efectos visuales (`imagenes/efectos/`): [pixelfx](https://github.com/patch-gg/pixelfx) de Patch y Hugo Duprez,
   licencia MIT, exportados con la paleta de InCARRY.
 - Fuentes: Pirata One y Pixelify Sans (SIL Open Font License, ver `fonts/`).
-- Nota histórica: el mito de Inkarrí se recoge en comunidades andinas desde el siglo XX; el juego
-  lo reinterpreta libremente.
+- Nota histórica: InCarry es ficción inspirada en hechos reales de la conquista del Tahuantinsuyo (1532-1533).
+  El dios tigre es una metáfora del rumor (三人成虎) y el Fraile Negro se inspira en el dominico Vicente de Valverde.
+  **Inkarry** es el nombre del héroe en el juego; **Inkarrí** es el mito andino, recogido en comunidades
+  andinas desde el siglo XX, que el juego reinterpreta libremente.

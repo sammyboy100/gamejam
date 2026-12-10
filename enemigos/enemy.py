@@ -1,4 +1,4 @@
-"""Clase base de los enemigos (como Enemy en el Galaga): física, vida, parpadeo al ser golpeado."""
+"""Clase base de los enemigos: física, vida, parpadeo al ser golpeado."""
 import random
 import pygame
 from config import GROUND, GRAVITY

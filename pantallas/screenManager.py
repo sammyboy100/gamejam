@@ -1,4 +1,4 @@
-"""Dirige el orden de las pantallas (como el ScreenManager del Galaga):
+"""Dirige el orden de las pantallas:
 título → cinemática → zona 1 → epígrafe → zona 2 → epígrafe → Cajamarca → final."""
 import json
 import sys

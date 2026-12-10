@@ -1,4 +1,4 @@
-"""Administra los efectos de pixel art del mundo (como el bulletManager del Galaga):
+"""Administra los efectos de pixel art del mundo:
 los crea, los actualiza, los dibuja en su capa y los borra cuando terminan.
 También dibuja efectos fijos en bucle (braseros, antorchas, estrellas de aturdido)."""
 from effectSheet import EffectSheet

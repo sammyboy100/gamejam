@@ -1,4 +1,4 @@
-"""Crea las oleadas de enemigos cuando el jugador llega a cierto punto (como el spawner del Galaga)."""
+"""Crea las oleadas de enemigos cuando el jugador llega a cierto punto."""
 from alabardero import Alabardero
 from penitente import Penitente
 from arcabucero import Arcabucero

@@ -23,7 +23,7 @@
         0.5
       ],
       "time": 5.0,
-      "text": "Desde el mar llegaron barcos. Muchos creyeron que eran dioses: Viracocha, que volvía."
+      "text": "Desde el mar llegaron barcos, y corrió la voz: eran dioses, Viracocha que volvía."
     },
     {
       "type": "scene",
@@ -36,7 +36,7 @@
       ],
       "flash": "crimson",
       "time": 5.0,
-      "text": "Los enemigos del Inca les creyeron y pelearon a su lado. Aun así, no podían vencerlo."
+      "text": "Los enemigos del Inca repitieron la voz y pelearon a su lado. Aun así, no podían vencerlo."
     },
     {
       "type": "scene",
@@ -76,7 +76,7 @@
         1.0,
         0.5
       ],
-      "text": "Los enemigos del Inca adoraron a un dios tigre, nacido de esa mentira.",
+      "text": "Tres voces lo repitieron tanto que se volvió real: nació un dios tigre, y lo adoraron.",
       "time": 5.0,
       "video": "video_07_falso_tigre",
       "loop": "pingpong",
@@ -91,7 +91,7 @@
         1.0,
         0.5
       ],
-      "text": "Y quienes lo adoraban, incas y españoles, se fueron pudriendo por dentro.",
+      "text": "El rumor los fue pudriendo por dentro: a unos por fe, a otros por oro.",
       "time": 5.0
     },
     {

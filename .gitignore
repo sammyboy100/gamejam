@@ -5,10 +5,11 @@ venv/
 .vscode/
 .DS_Store
 build/
-kimsa_web/
+incarry_web/
 .wrangler/
 save.json
 settings.json
 /python
 ranking_local.json
 InCarry_itch.zip
+.pytest_cache/

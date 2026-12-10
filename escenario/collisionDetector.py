@@ -1,4 +1,4 @@
-"""Detecta choques: golpes del quipu, ataques enemigos, proyectiles y plataformas (como en el Galaga)."""
+"""Detecta choques: golpes del quipu, ataques enemigos, proyectiles y plataformas."""
 import pygame
 
 

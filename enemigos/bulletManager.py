@@ -1,4 +1,4 @@
-"""Administra los rumores en el aire (como el bulletManager del Galaga)."""
+"""Administra los rumores en el aire."""
 from bullet import Bullet
 from config import GROUND
 

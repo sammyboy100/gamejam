@@ -1,4 +1,4 @@
-"""Constantes de KIMSA: tamaños, física, paleta andina y rutas."""
+"""Constantes de InCarry: tamaños, física, paleta andina y rutas."""
 import os
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # config.py vive en nucleo/

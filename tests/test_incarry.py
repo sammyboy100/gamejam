@@ -1,4 +1,4 @@
-"""Pruebas de KIMSA. Ejecutar desde la carpeta kimsa:  python -m unittest discover tests"""
+"""Pruebas de InCarry. Ejecutar desde la carpeta del juego:  python -m pytest tests"""
 import os
 import sys
 import random
