@@ -1,8 +1,18 @@
 # InCARRY · Tres voces hacen un tigre
 
-Juego de acción y plataformas 2D en PyGame, oscuro y andino, inspirado en *Blasphemous*.
+Juego de acción y plataformas 2D en PyGame, oscuro y andino.
+Hecho por **Erick Daniel Ortega Morán** y **Giordano Medrano Cangalaya**.
 Proyecto de Game Jam con el tema **"Tres personas hacen un tigre"** (三人成虎: si tres personas
 repiten que hay un tigre en el mercado, la gente termina creyéndolo). Una partida dura unos 5 minutos.
+
+## Por qué InCarry
+
+Le tenemos amor a la cultura peruana y quisimos contarla desde otro enfoque, uno más oscuro: los mitos
+andinos, la conquista y la memoria de los quipus convertidos en un juego de acción. Le pusimos corazón a
+cada detalle (la historia, los nombres en quechua, las huacas, los tambos, el Qhapaq Ñan, la música y
+cada efecto) porque queríamos que quien lo juegue sienta esa cultura, no que solo la vea de fondo.
+
+Jugarlo en el navegador: **https://sammyboy100.itch.io/incarry-gg**
 
 ## Historia
 
@@ -16,10 +26,12 @@ cabeza en el **Ukhu Pacha**, encerró su alma en una jaula y apresó a los gener
 
 Los **quipucamayoc**, la última resistencia, trajeron entre la vida y la muerte al mito: **Inkarry**.
 Su misión: liberar a los generales, recuperar la cabeza del Inca y devolverle algo de paz al mundo.
-Con tres voces verdaderas nace el tigre verdadero, el **Otorongo Dorado**. Al final el Inca abre los ojos…
-pero Inkarry ve llegar más barcos: no era el final de la conquista, era su comienzo.
+Con tres voces verdaderas nace el tigre verdadero, el **Otorongo Dorado**. Al final el alma del Inca vuelve
+a la tierra, donde dicen que su cuerpo vuelve a crecer… pero Inkarry ve llegar más barcos: no era el final de
+la conquista, era su comienzo.
 
-Los **quipus** escondidos en los niveles guardan la verdad que nadie quiso oír; un narrador los lee.
+Los **quipus** escondidos en los niveles los dejó un cronista sin nombre, uno de los quipucamayoc: leídos en
+orden cuentan toda la historia, y cada uno dice hacia dónde seguir.
 
 ## Cómo se juega
 
@@ -28,7 +40,7 @@ Los **quipus** escondidos en los niveles guardan la verdad que nadie quiso oír;
 | A / D (o flechas) | Moverse |
 | W / ESPACIO | Saltar (manteniendo = salto alto) |
 | S | Agacharse (los disparos de arcabuz pasan por encima) |
-| J / Z | Latigazo de quipu (combo de 3: el tercero pega doble). Desde 3 golpes seguidos aparece el contador |
+| J / Z | Latigazo de quipu (combo de 3: el tercero pega doble). Al 5.º y al 8.º golpe seguido ganas Kallpa |
 | K / X / SHIFT | Esquivar (invulnerable mientras dura) |
 | K y enseguida J | **Embestida**: sales disparado con el látigo por delante (golpe fuerte) |
 | S + J en el aire | **Golpe de cóndor**: caes en picada y la onda golpea a todos alrededor |
@@ -39,7 +51,7 @@ Los **quipus** escondidos en los niveles guardan la verdad que nadie quiso oír;
 | L / C | Golpe de Inti; con las 3 voces y la Kallpa llena, el **Rugido del Otorongo Dorado** |
 | H | Mascar coca: recupera vida (te deja expuesto un momento) |
 | E / F | Purificar una huaca vencida · ejecutar a un enemigo aturdido (**penitencia**) · anudar un tambo |
-| ESC / P | Pausa |
+| ESC / P | Pausa (desde ahí, **Combos**: la lista de técnicas y sus teclas) |
 | F11 | Pantalla completa |
 | ENTER | Avanzar texto (ESC salta la cinemática) |
 
@@ -63,6 +75,16 @@ Los **quipus** escondidos en los niveles guardan la verdad que nadie quiso oír;
 - **Coca.** La chuspa guarda hasta 3 cargas; algunos enemigos sueltan un kintu que devuelve una.
 - **Victoria:** romper las tres cadenas y vencer al Fraile Negro en el Ukhu Pacha.
 - **Derrota:** perder todas tus vidas (según la dificultad). Puedes **reintentar el nivel** donde caíste.
+
+## Ranking en línea
+
+Al terminar la historia escribes tu nombre y tu tiempo entra a la tabla de tu dificultad (no cuentan las
+cinemáticas ni la pausa). Desde el menú → **Ranking** se ven las tablas de las cuatro dificultades, con
+[A] y [D]. La tabla es la misma en itch.io y en la versión de PC: vive en un servidor pequeño de Cloudflare
+(`ranking_server/`). Sin internet, el juego guarda los tiempos en ese equipo.
+
+El **Versus** de 2 jugadores (Inkarry, Rumiñahui y Quisquis) aparece como *próximamente*: llegará en una
+próxima versión.
 
 ## Niveles
 
@@ -110,7 +132,12 @@ python -m pytest tests
 ```
 
 La partida se guarda en `save.json` (menú → **Continuar**). Las opciones (volumen, pantalla completa)
-se guardan en `settings.json`. `PUBLICAR_WEB.bat` genera la versión web con pygbag y la sube.
+se guardan en `settings.json`.
+
+- `PUBLICAR_WEB.bat` genera la versión web con pygbag y deja `InCarry_itch.zip` listo para subir a itch.io
+  (con la música en versiones cortas de `music_web/`, que cargan rápido en el navegador).
+- `PUBLICAR_RANKING.bat` publica el servidor del ranking en Cloudflare y guarda su dirección en
+  `data/ranking.json` (solo hace falta una vez).
 
 ## Estructura del código (como las librerías del profesor)
 
@@ -125,22 +152,25 @@ gamejam/
 ├── carpetas.py        dice a Python dónde están las carpetas de código
 ├── nucleo/            config, gameState, settings, savegame, difficulty, spriteSheet
 ├── pantallas/         screenBase (loop) → screenManager, screenTitle, screenCinematic, screenGame,
-│                      screenResult, screenOptions, screenCredits (+ stillCamera, noKeys)
-├── personajes/        player (Inkarry), allies + strike (Rumiñahui y Quisquis), ejecucion, coca
+│                      screenResult, screenRanking, screenOptions, screenCredits, screenVersus
+│                      (+ stillCamera, noKeys)
+├── personajes/        player (Inkarry), allies + strike (Rumiñahui y Quisquis), ejecucion, coca,
+│                      fighter (luchadores del versus)
 ├── enemigos/          enemy → soldier → alabardero, arcabucero, rodelero · huaca, huacaFx, chasqui
 │                      enemySpawner, attackDirector, bullet, bulletManager
 ├── jefes/             andaDelSanto, otorongo, falsoViracocha, fraileNegro, inquisidor
 ├── escenario/         world (una zona), spiritWorld (dos mundos), fondos, plataformas, puertas,
 │                      empalizadas, quipus, tambos, cámara, colisiones, partículas
-├── interfaz/          hud, overlay, menuList, fonts, whisperText, cronica
+├── interfaz/          hud, overlay, menuList, fonts, whisperText, cronica, combos, ranking
 ├── sonido/            soundManager, musicSynth, musicTrack, adaptiveMusic, musicLibrary
 ├── efectos/           effectSheet, pixelEffect, effectManager (efectos de pixel art: parry, Inti, almas…)
-├── data/              zones.json, story.json, credits.json (niveles y guion, sin tocar código)
+├── data/              zones.json, story.json, credits.json, ranking.json (niveles y guion, sin tocar código)
+├── ranking_server/    el servidor del ranking (Cloudflare Workers)
 ├── imagenes/
 │   ├── sprites/       una carpeta por personaje: inkarry/, fraile/, huaca/, rumi/, quisquis/,
 │   │                  alabardero/, arcabucero/, rodelero/, anda/, otorongo/… + efectos/ y objetos/
 │   ├── fondos/  cine/  puertas/  plataformas/  ui/  tigre/  cronica/
-├── music/  fonts/
+├── music/  music_web/  fonts/
 └── tests/             pruebas y un bot que juega cada zona
 ```
 
@@ -150,6 +180,9 @@ Herencia principal: `ScreenBase` → todas las pantallas · `Enemy` → `Soldier
 `importar_sprites.py` pasa al juego los sprites generados en Flow y los guarda en `imagenes/sprites/<personaje>/`.
 
 ## Créditos
+
+- Equipo: **Erick Daniel Ortega Morán** y **Giordano Medrano Cangalaya** (dirección, guion, diseño y programación).
+- Profesor: **Peter Montalvo**.
 
 - Láminas de Felipe Guamán Poma de Ayala, *El primer nueva corónica y buen gobierno* (1615),
   Biblioteca Real de Dinamarca, GKS 2232 4º. Dominio público.
