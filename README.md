@@ -14,6 +14,18 @@ cada efecto) porque queríamos que quien lo juegue sienta esa cultura, no que so
 
 Jugarlo en el navegador: **https://sammyboy100.itch.io/incarry-gg**
 
+## Capturas
+
+![Menú principal de InCarry](capturas/00_menu.png)
+
+| | |
+|---|---|
+| ![Qhapaq Ñan](capturas/01_qhapaq.png) <br> **Qhapaq Ñan**, el camino de los apus | ![Templo del Sol](capturas/02_templo.png) <br> **Templo del Sol**, profanado |
+| ![El Falso Viracocha](capturas/03_viracocha.png) <br> **Cajamarca**: el Falso Viracocha | ![El último atardecer](capturas/04_atardecer.png) <br> **El último atardecer**, todo en silueta |
+| ![El Fraile Negro](capturas/05_fraile.png) <br> **Ukhu Pacha**: el Fraile Negro y el alma del Inca | ![Cinemática](capturas/06_cinematica.png) <br> Cinemática: el dios tigre nacido de la mentira |
+
+![Diálogo con Rumiñahui](capturas/07_dialogo.png)
+
 ## Historia
 
 Desde el mar llegaron barcos al gran Imperio inca. Muchos creyeron que era **Viracocha**, que volvía.
