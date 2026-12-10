@@ -23,7 +23,7 @@
         0.5
       ],
       "time": 5.0,
-      "text": "Desde el mar llegaron barcos. Muchos creyeron que era Viracocha, que volvía."
+      "text": "Desde el mar llegaron barcos. Muchos creyeron que eran dioses: Viracocha, que volvía."
     },
     {
       "type": "scene",
@@ -76,7 +76,7 @@
         1.0,
         0.5
       ],
-      "text": "Los enemigos del Inca adoraron a un dios tigre, nacido de la mentira.",
+      "text": "Los enemigos del Inca adoraron a un dios tigre, nacido de esa mentira.",
       "time": 5.0,
       "video": "video_07_falso_tigre",
       "loop": "pingpong",
@@ -91,7 +91,7 @@
         1.0,
         0.5
       ],
-      "text": "Y poco a poco, incas y españoles se fueron pudriendo por dentro.",
+      "text": "Y quienes lo adoraban, incas y españoles, se fueron pudriendo por dentro.",
       "time": 5.0
     },
     {
@@ -105,7 +105,7 @@
       ],
       "track": "menu",
       "time": 5.0,
-      "text": "El Fraile encadenó la cabeza del Inca en el Ukhu Pacha, encerró su alma en una jaula y apresó a sus generales."
+      "text": "El Fraile encadenó la cabeza del Inca en el Ukhu Pacha, encerró su alma con ella y apresó a sus generales."
     },
     {
       "type": "scene",
@@ -117,14 +117,14 @@
         0.5
       ],
       "time": 5.5,
-      "text": "Los quipucamayoc, la última resistencia, anudaron un llamado entre la vida y la muerte…"
+      "text": "Los quipucamayoc, archivistas del imperio y última resistencia, anudaron un llamado entre la vida y la muerte…"
     },
     {
       "type": "scene",
       "video": "video_n10_despertar",
       "image": "cine_n10_despertar",
       "time": 6.5,
-      "text": "…y trajeron al mito: Inkarry. Su misión: liberar a Rumiñahui y Quisquis, recuperar la cabeza del Inca y devolverle algo de paz al mundo.",
+      "text": "…y trajeron al mito: Inkarry. Su misión: liberar a Rumiñahui y Quisquis, recuperar la cabeza del Inca y liberar su alma.",
       "loop": "pingpong"
     },
     {
@@ -176,7 +176,7 @@
       "left": "inkarry",
       "right": "rumi",
       "speaker": "rumi",
-      "text": "La tiene el Fraile Negro. Y los enemigos del Inca ya adoran a su dios tigre. Tres voces lo hicieron nacer.",
+      "text": "La tiene el Fraile Negro, abajo, en el Ukhu Pacha. Y los enemigos del Inca ya adoran a su dios tigre.",
       "cont": true
     },
     {
@@ -185,7 +185,7 @@
       "left": "inkarry",
       "right": "rumi",
       "speaker": "inkarry",
-      "text": "Entonces seremos tres voces que lo deshagan. Camina conmigo, ojo de piedra.",
+      "text": "Tres voces falsas lo crearon. Tres verdaderas lo deshacen. Camina conmigo, ojo de piedra.",
       "cont": true
     },
     {
@@ -206,7 +206,7 @@
       ],
       "flash": "gold",
       "time": 6.5,
-      "text": "El Otorongo de Hierro cayó, y Inkarry rompió la jaula. Adentro, Quisquis seguía respirando."
+      "text": "El Otorongo de Hierro cayó, y Inkarry rompió su celda de hierro. Dentro, Quisquis seguía respirando."
     },
     {
       "type": "dialog",
@@ -223,7 +223,7 @@
       "left": "inkarry",
       "right": "quisquis",
       "speaker": "inkarry",
-      "text": "La bestia de hierro cayó. Pero su dios sigue vivo, y lo alimenta una mentira.",
+      "text": "La bestia de hierro cayó. Pero el falso dios al que servía sigue vivo, y lo alimenta una mentira.",
       "cont": true
     },
     {
@@ -273,7 +273,7 @@
       "left": "inkarry",
       "right": "quisquis",
       "speaker": "quisquis",
-      "text": "Al dios tigre lo adoran en Cajamarca, donde cayó el Inca. Antes de bajar por el Fraile, hay que callar sus tres bocas."
+      "text": "Al falso Viracocha, el dios tigre, lo adoran en Cajamarca, donde cayó el Inca. Antes de bajar por el Fraile, hay que callar sus tres bocas."
     },
     {
       "type": "epigraph",
@@ -299,7 +299,7 @@
         0.6
       ],
       "time": 5.5,
-      "text": "El dios tigre se deshizo en hilos. Sus tres bocas se callaron para siempre."
+      "text": "El falso Viracocha se deshizo en hilos. Sus tres bocas se callaron para siempre."
     },
     {
       "type": "scene",
@@ -323,7 +323,7 @@
         0.6
       ],
       "time": 6.0,
-      "text": "Pero el Fraile seguía abajo, en el Ukhu Pacha, bebiendo la luz del alma del Inca. Al caer el sol, Inkarry fue a buscarlo.",
+      "text": "Pero quien sembró el rumor seguía abajo, bebiendo el alma del Inca. Al caer el sol, Inkarry fue a buscarlo.",
       "respaldo": "cine_n08_cabeza_generales"
     }
   ],
@@ -354,14 +354,14 @@
       "image": "cine_f03_alma_tierra",
       "flash": "gold",
       "time": 6.0,
-      "text": "Cayó la última cadena. El alma del Inca, libre, se hundió en la tierra. Dicen que allí abajo su cuerpo vuelve a crecer.",
+      "text": "Cayó la última cadena. Ante Rumiñahui y Quisquis, el alma del Inca, libre, se hundió en la tierra. Dicen que allí abajo su cuerpo vuelve a crecer.",
       "respaldo": "cine_n10_despertar"
     },
     {
       "type": "scene",
       "image": "cine_f04_cumbre",
       "time": 5.5,
-      "text": "Inkarry subió a la cumbre a mirar el mar. Y vio llegar más barcos.",
+      "text": "Inkarry subió a la cumbre a mirar el mar. Los dioses eran mentira. Los barcos, no: llegaban más.",
       "respaldo": "cine_n02_barcos"
     },
     {

@@ -124,11 +124,11 @@
       ],
       [
         500,
-        "Huaca enferma: véncela y decide. [J] la destruye, [E] la purifica (cuesta Kallpa)."
+        "Huaca enferma: el Fraile la envenenó con su rumor. Véncela y decide. [J] la destruye, [E] la purifica (cuesta Kallpa)."
       ],
       [
         720,
-        "[Q]: eres medio muerto y puedes cruzar al Ukhu Pacha (gasta Kallpa). Allá arriba alguien dejó un quipu."
+        "[Q]: eres medio muerto y puedes cruzar al Ukhu Pacha, el mundo de los muertos (gasta Kallpa). Allá arriba alguien dejó un quipu."
       ],
       [
         960,
@@ -164,7 +164,7 @@
         "x": 1400,
         "y": 170,
         "title": "Quipu sin nombre · II",
-        "text": "Los enemigos del Inca les creyeron y pelearon a su lado. Aun así no podían vencernos. Entonces apareció el Fraile Negro.",
+        "text": "Me dieron un mensaje en Tumbes: «vienen dioses». Lo corrí hasta Cajamarca sin saber si era cierto.",
         "camino": "Vence a los guardias y abre la reja: Rumiñahui sabe dónde está el templo."
       }
     ],
@@ -173,7 +173,7 @@
         "x": 1290
       }
     ],
-    "mission": "Misión 1: libera al general Rumiñahui"
+    "mission": "Misión 1: llega hasta el Anda del Santo y libera a Rumiñahui"
   },
   {
     "id": "huaca",
@@ -286,7 +286,7 @@
       ],
       [
         430,
-        "Los soldados con oro maldito solo se hieren desde el Ukhu Pacha ([Q])."
+        "Los soldados con oro maldito (el pago del Fraile) solo se hieren desde el Ukhu Pacha ([Q])."
       ],
       [
         860,
@@ -308,14 +308,14 @@
         "y": 140,
         "realm": "muertos",
         "title": "Quipu sin nombre · III",
-        "text": "El Fraile les dio poder. En Cajamarca arrancaron la cabeza del Inca, y la tierra se quedó sin voz.",
+        "text": "El capitán ya no duerme. Dice que el tigre le habla con la voz del fraile.",
         "camino": "Las huacas están enfermas. Destruirlas es fácil; purificarlas cuesta Kallpa."
       },
       {
         "x": 1030,
         "y": 168,
         "title": "Quipu sin nombre · IV",
-        "text": "Los enemigos del Inca adoraron al dios tigre. Poco a poco nos corrompimos: los nuestros y los españoles por igual.",
+        "text": "No enfermamos solas. Nos dieron de beber el rumor: «son dioses, arrodíllate».",
         "camino": "Quisquis espera libre más adelante. Con él, baja a Cajamarca."
       }
     ],
@@ -324,7 +324,7 @@
         "x": 1085
       }
     ],
-    "mission": "Misión 2: libera al general Quisquis"
+    "mission": "Misión 2: derrota al Otorongo de Hierro y libera a Quisquis"
   },
   {
     "id": "cajamarca",
@@ -439,7 +439,7 @@
         "y": 140,
         "realm": "muertos",
         "title": "Quipu sin nombre · V",
-        "text": "Los quipucamayoc fuimos la última resistencia. Anudamos entre la vida y la muerte al que el mito llamaba Inkarry.",
+        "text": "Los quipucamayoc fuimos la última resistencia. Guardamos la verdad y anudamos entre la vida y la muerte al que el mito llamaba Inkarry.",
         "camino": "El dios tigre tiene tres bocas. Córtale los nudos cuando baje a golpear el suelo."
       },
       {
@@ -458,7 +458,7 @@
     "hints": [
       [
         60,
-        "Chasquis poseídos por el rumor: corren a juntarse. Golpea al que se adelanta antes de que lleguen todos."
+        "Los chasquis repiten el rumor sin saberlo: no son tus enemigos, libéralos. Golpea al que se adelanta antes de que lleguen todos."
       ],
       [
         470,
@@ -470,10 +470,10 @@
       ],
       [
         1250,
-        "El Falso Viracocha flota fuera de tu alcance. Cuando baje a golpear el suelo, corta sus tres nudos."
+        "El Falso Viracocha flota fuera de tu alcance. Cuando baje a golpear el suelo, corta sus tres nudos (sus tres bocas)."
       ]
     ],
-    "mission": "Misión 3: calla las tres bocas del dios tigre"
+    "mission": "Misión 3: calla las tres bocas del Falso Viracocha"
   },
   {
     "id": "ocaso",
@@ -510,17 +510,17 @@
     "hints": [
       [
         40,
-        "Inti se apaga detrás de los cerros. Desde aquí, solo sombras."
+        "Inti, el sol, se apaga detrás de los cerros. Desde aquí, solo sombras."
       ],
       [
         620,
-        "Penitentes del Fraile cuidan la boca del Ukhu Pacha. Que ninguno te siga adentro."
+        "Flagelantes del Fraile custodian la boca del Ukhu Pacha. Que ninguno te siga adentro."
       ]
     ],
     "music_calm": "lament",
     "music_fight": null,
     "door": "cueva",
-    "mission": "Misión 4: llega a la boca del Ukhu Pacha"
+    "mission": "Misión 4: llega a la boca del Ukhu Pacha, donde el Fraile guarda al Inca"
   },
   {
     "id": "ukhu",
@@ -572,6 +572,6 @@
     "music_calm": "jefe_f1",
     "music_fight": null,
     "door": "portal",
-    "mission": "Misión final: rompe las cadenas y libera el alma del Inca"
+    "mission": "Misión final: rompe las cadenas y libera al Inca"
   }
 ]

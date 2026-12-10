@@ -83,7 +83,7 @@
   "hints": [
     [
       0,
-      "[A] [D] para caminar. Avanza hacia la derecha."
+      "Eres Inkarry. [A] [D] para caminar. Avanza hacia la derecha."
     ],
     [
       230,
@@ -127,11 +127,11 @@
     ],
     [
       1880,
-      "Huaca enferma: véncela y elige. [J] la destruye, [E] la purifica con 30 de Kallpa."
+      "Huaca enferma: el Fraile la envenenó con su rumor. Véncela y elige. [J] la destruye, [E] la purifica con 30 de Kallpa."
     ],
     [
       1950,
-      "[Q]: eres medio muerto, puedes cruzar al Ukhu Pacha. Allí aparecen plataformas y quipus ocultos: los quipus guardan la memoria, tócalos para leerla."
+      "[Q]: eres medio muerto, puedes cruzar al Ukhu Pacha, el mundo de los muertos. Allí aparecen plataformas y quipus ocultos: los quipus guardan la memoria, tócalos para leerla."
     ],
     [
       2120,

@@ -119,13 +119,13 @@ class World:
     def on_boss(self, kind, boss):
         self.boss = boss
         if kind == 'fraile':
-            self.events.append(('boss', 'El Fraile Negro', 'el extirpador de idolatrías'))
+            self.events.append(('boss', 'El Fraile Negro', 'el que encadenó el alma del Inca'))
         elif kind == 'anda':
-            self.events.append(('boss', 'El Anda del Santo', 'la procesión que camina sola'))
+            self.events.append(('boss', 'El Anda del Santo', 'el altar que encierra a Rumiñahui'))
         elif kind == 'viracocha':
-            self.events.append(('boss', 'El Falso Viracocha', 'el dios tigre de tres bocas'))
+            self.events.append(('boss', 'El Falso Viracocha', 'el rumor hecho dios, de tres bocas'))
         else:
-            self.events.append(('boss', 'Otorongo de Hierro', 'la bestia del falso tigre'))
+            self.events.append(('boss', 'Otorongo de Hierro', 'la bestia de hierro del falso tigre'))
 
     # ---------- lo que usa la IA de los enemigos ----------
     def alert_nearby(self, source, radius, force=False):
