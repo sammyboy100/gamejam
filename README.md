@@ -22,7 +22,7 @@ Jugarlo en el navegador: **https://sammyboy100.itch.io/incarry-gg**
 |---|---|
 | ![Qhapaq Ñan](capturas/01_qhapaq.png) <br> **Qhapaq Ñan**, el camino de los apus | ![Templo del Sol](capturas/02_templo.png) <br> **Templo del Sol**, profanado |
 | ![El Falso Viracocha](capturas/03_viracocha.png) <br> **Cajamarca**: el Falso Viracocha | ![El último atardecer](capturas/04_atardecer.png) <br> **El último atardecer**, todo en silueta |
-| ![El Fraile Negro](capturas/05_fraile.png) <br> **Ukhu Pacha**: el Fraile Negro y el alma del Inca | ![Cinemática](capturas/06_cinematica.png) <br> Cinemática: el dios tigre nacido de la mentira |
+| ![El Fraile Negro](capturas/05_fraile.png) <br> **Ukhu Pacha**: el Fraile Negro y el alma del Inca | ![Cinemática](capturas/06_cinematica.png) <br> Cinemática: el falso dios y su bestia de hierro, nacidos del rumor |
 
 ![Diálogo con Rumiñahui](capturas/07_dialogo.png)
 
@@ -32,7 +32,7 @@ Desde el mar llegaron barcos al gran Imperio inca. Muchos creyeron que era **Vir
 Los enemigos del Inca les creyeron y pelearon a su lado, pero no podían vencerlo. Entonces apareció el
 **Fraile Negro** y les dio poder a cambio de sus almas. En Cajamarca le arrancaron la cabeza al Inca.
 
-Tres voces repitieron el rumor hasta volverlo real (三人成虎) y nació un **dios tigre**. El rumor envenenó a chasquis
+Tres voces repitieron el rumor hasta volverlo real (三人成虎) y nació un **falso dios** con su bestia de hierro. El rumor envenenó a chasquis
 y huacas: unos lo siguieron por fe, otros por oro, y todos se fueron pudriendo por dentro. El Fraile encadenó la
 cabeza en el **Ukhu Pacha**, encerró su alma en una jaula y apresó a los generales **Rumiñahui** y **Quisquis**.
 
@@ -104,7 +104,7 @@ próxima versión.
 |---|---|---|---|
 | 1 | **Qhapaq Ñan**, el camino de los apus | Liberar al general Rumiñahui | El Anda del Santo |
 | 2 | **Templo del Sol**, profanado | Liberar al general Quisquis | El Otorongo de Hierro |
-| 3 | **Cajamarca**, donde adoran al dios tigre | Callar las tres bocas del dios tigre | El Falso Viracocha |
+| 3 | **Cajamarca**, donde adoran al falso Viracocha | Callar las tres bocas del Falso Viracocha | El Falso Viracocha |
 | 4 | **El último atardecer**, la boca del Ukhu Pacha (todo en silueta) | Llegar a la cueva | — (penitentes) |
 | 5 | **Ukhu Pacha**, donde el Fraile guarda al Inca | Romper las cadenas y liberar el alma del Inca | El Fraile Negro |
 
@@ -202,6 +202,6 @@ Herencia principal: `ScreenBase` → todas las pantallas · `Enemy` → `Soldier
   licencia MIT, exportados con la paleta de InCARRY.
 - Fuentes: Pirata One y Pixelify Sans (SIL Open Font License, ver `fonts/`).
 - Nota histórica: InCarry es ficción inspirada en hechos reales de la conquista del Tahuantinsuyo (1532-1533).
-  El dios tigre es una metáfora del rumor (三人成虎) y el Fraile Negro se inspira en el dominico Vicente de Valverde.
+  El tigre es una metáfora del rumor (三人成虎) y el Fraile Negro se inspira en el dominico Vicente de Valverde.
   **Inkarry** es el nombre del héroe en el juego; **Inkarrí** es el mito andino, recogido en comunidades
   andinas desde el siglo XX, que el juego reinterpreta libremente.
