@@ -1,9 +1,44 @@
-# InCARRY · Tres voces hacen un tigre
+<p align="center">
+  <img src="capturas/banner.png" alt="InCarry: tres voces hacen un tigre" width="100%">
+</p>
 
-Juego de acción y plataformas 2D en PyGame, oscuro y andino.
+<p align="center">
+  <a href="https://sammyboy100.itch.io/incarry-gg"><img src="https://img.shields.io/badge/%E2%96%B6%20JUGAR%20EN%20ITCH.IO-b3202a?style=for-the-badge" alt="Jugar en itch.io"></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python 3.10+">
+  <img src="https://img.shields.io/badge/PyGame-2.5%2B-2e8b57" alt="PyGame">
+  <img src="https://img.shields.io/badge/Game%20Jam-2026-d4a017" alt="Game Jam 2026">
+  <img src="https://img.shields.io/badge/Duraci%C3%B3n-~5%20min-8a2be2" alt="Una partida dura unos 5 minutos">
+  <img src="https://img.shields.io/badge/Windows%20%C2%B7%20Web-444" alt="Windows y navegador">
+</p>
+
+<p align="center"><em>Juego de acción y plataformas 2D en PyGame, oscuro y andino.</em></p>
+
 Hecho por **Erick Daniel Ortega Morán** y **Giordano Medrano Cangalaya**.
 Proyecto de Game Jam con el tema **"Tres personas hacen un tigre"** (三人成虎: si tres personas
 repiten que hay un tigre en el mercado, la gente termina creyéndolo). Una partida dura unos 5 minutos.
+
+<p align="center">
+  <img src="capturas/jugabilidad.gif" alt="Combate en el Qhapaq Ñan" width="720">
+</p>
+
+**Contenido:**
+[Por qué InCarry](#por-qué-incarry) ·
+[Capturas](#capturas) ·
+[Historia](#historia) ·
+[Cómo se juega](#cómo-se-juega) ·
+[Reglas](#reglas-y-mecánicas) ·
+[Ranking](#ranking-en-línea) ·
+[Niveles](#niveles) ·
+[Enemigos](#enemigos) ·
+[Dificultad](#dificultad) ·
+[Cómo ejecutarlo](#cómo-ejecutarlo) ·
+[Estructura](#estructura-del-código-como-las-librerías-del-profesor) ·
+[Créditos](#créditos)
+
+---
 
 ## Por qué InCarry
 
